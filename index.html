@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mapa estratégico de Jenny</title>
+<meta name="claude:search" content="Herramienta de trabajo con el plan profesional de una psicóloga clínica, en colores claros y lenguaje simple: las tareas de esta semana para marcar, el camino de fechas y metas de 2026 a 2029, lo esencial del plan y el documento completo con un buscador de enlaces. Estética serena en crema y verde suave.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F6E56'/%3E%3Cg fill='none' stroke='%23E1F5EE' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' transform='translate%284 4%29'%3E%3Cpath d='M12 22V13'/%3E%3Cpath d='M12 13c0-3.6-2.7-6.3-6.3-6.3C5.7 10.3 8.4 13 12 13z'/%3E%3Cpath d='M12 13c0-2.9 2.2-5.4 5.4-5.4C17.4 10.5 15.2 13 12 13z'/%3E%3Ccircle cx='12' cy='4.4' r='1.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#FAF8F3;--ink:#16261F;--mut:#4D5F57;--line:#E9E3D6;--card:#FFFFFF;--soft:#E1F5EE;--pri:#0F6E56;--prit:#0B5A46;--gold:#BA7517;--goldt:#7A4A0C;--golds:#FBEBD3;--serif:Fraunces,Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;color:var(--ink)}
+a{color:var(--pri);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ev{display:inline-block;font:600 12px/1.45 var(--sans);padding:1px 8px;border-radius:999px;vertical-align:1px;background:var(--soft);color:var(--prit);border:1px solid #9ED9C3}
+.ev-i{background:#fff;color:var(--mut);border:1px dashed #8A9A93}
+.ev-c{background:var(--golds);color:var(--goldt);border:1px dotted var(--gold)}
+.dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;vertical-align:-1px}.dot.g{background:#1D9E75}.dot.y{background:#E2B33C}.dot.r{background:#C8463B}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:10px 24px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand span{font:500 20px/1.2 var(--serif)}
+.nav{display:flex;gap:6px;margin-left:auto}
+.nav button{border:0;background:none;padding:10px 18px;border-radius:999px;font-weight:600;color:var(--mut);min-height:44px;font-size:15.5px}
+.nav button[aria-current=page]{background:var(--soft);color:var(--prit)}
+.today{font-size:13px;color:var(--mut);flex:none}
+.phelp{display:none}
+.tabs{display:none}
+.foot{position:sticky;bottom:0;z-index:15;padding:8px 24px;background:var(--bg);border-top:1px solid var(--line);font-size:12.5px;color:var(--mut);text-align:center}
+main{max-width:860px;margin:0 auto;padding:28px 24px 40px}
+.view{display:none}.view.on{display:block}
+.pane{position:relative}
+.pg-ctl{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px}
+.pg-ctl[hidden]{display:none}
+.pg-ctl button{min-height:40px;padding:4px 14px;border-radius:999px;border:1.5px solid var(--pri);background:#fff;color:var(--pri);font-weight:700;font-size:14px}
+.pg-ctl button:disabled{opacity:.3;cursor:default}
+.pg-n{font-size:13px;color:var(--mut)}
+.blk{padding-bottom:12px}
+.sub{display:none;align-items:center;gap:8px;margin-bottom:14px}
+.sub.on{display:flex}
+.sub .ttl{flex:1;font-size:14px;color:var(--mut)}
+.back,.chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--pri);background:#fff;color:var(--pri);font-weight:700;font-size:14px}
+.chip:disabled{opacity:.3;cursor:default}
+.big h1{font-size:40px}
+.muted{color:var(--mut);margin:4px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.next{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;padding:14px 16px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.next.urg{background:var(--golds);border-color:#EED3A6}
+.next b{font-size:14px}
+.next .cd{font:500 19px/1.2 var(--serif);color:var(--goldt);text-align:right}
+.next .tt{grid-column:1/-1;font-size:15px;line-height:1.45}
+.h2{font-size:24px;margin-top:8px}
+.prog{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--prit)}
+.prog i{flex:1;height:8px;border-radius:8px;background:var(--soft);overflow:hidden}
+.prog i b{display:block;height:100%;background:#1D9E75;transition:width .5s}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.chk input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#0F6E56}
+.chk label{flex:1;cursor:pointer;line-height:1.45}
+.chk input:checked+label{color:var(--mut);text-decoration:line-through}
+.chk a{flex:none;font-size:13.5px;font-weight:700;min-height:32px;display:inline-flex;align-items:center}
+.btn{min-height:46px;padding:8px 20px;border-radius:999px;border:0;background:#0F6E56;color:#fff;font-weight:700;font-size:15px}
+.item{display:flex;width:100%;gap:14px;align-items:center;text-align:left;padding:14px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.item:hover{border-color:#9ED9C3}
+.item .tx{flex:1}
+.item strong{display:block;font-size:16px;line-height:1.3}
+.item small{display:block;font-size:14px;color:var(--mut);line-height:1.4;margin-top:2px}
+.item .go{flex:none;color:var(--pri);font-size:22px}
+.item.here{border:2px solid #1D9E75;background:#F4FBF8}
+.item.past{opacity:.6}
+.item .when{flex:none;width:86px;font-size:13px;font-weight:700;color:var(--goldt);line-height:1.3}
+.tag{display:inline-block;margin-top:6px;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:700;background:var(--golds);color:var(--goldt)}
+.tag.here{background:#1D9E75;color:#fff}
+.tag.ok{background:var(--soft);color:var(--prit)}
+.season{font:500 18px/1.3 var(--serif);color:var(--mut);margin:6px 0 0}
+.dt{font:500 17px/1.3 var(--serif);color:var(--goldt);margin:0}
+.title h2{font-size:30px;margin:4px 0 8px}
+.para{margin:0;font-size:16px}
+.lab{font-size:14px;font-weight:700;color:var(--prit);margin:0 0 4px}
+.row{padding:12px 0;border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.lchip{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border-radius:999px;background:var(--soft);color:var(--prit);font-size:14px;font-weight:600;text-decoration:none}
+.q{font-family:var(--serif);font-size:18px;color:var(--pri)}
+.nc{display:flex;gap:10px;padding:12px 16px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.nc::before{content:"";flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:#C8463B}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.reader h2.st{font-size:32px;margin-bottom:6px}
+.reader h3{font-size:22px;margin:14px 0 2px;scroll-margin-top:90px}
+.reader p{margin:0}
+.li{display:flex;gap:10px}.li .ln{flex:none;min-width:1.4em;font-weight:700;color:var(--pri)}
+blockquote{margin:0;padding:12px 16px;border-radius:12px;background:var(--golds);font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff;border-radius:12px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:700;padding:8px 10px;border-bottom:2px solid var(--line);vertical-align:bottom}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45}
+.rc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14.5px}
+.rc .rt{font-weight:700;margin:0 0 4px;font-size:15.5px}
+.rc dl{margin:0}.rc dt{font-size:13px;font-weight:700;color:var(--prit);margin-top:6px}.rc dd{margin:0;line-height:1.45}
+.ctrls{display:none;grid-template-columns:minmax(0,2fr) minmax(0,1.3fr) minmax(0,1fr);gap:10px;margin-bottom:10px}
+.ctrls.on{display:grid}
+.ctrls input,.ctrls select{min-height:46px;padding:8px 12px;border-radius:12px;border:1px solid #C9BFAC;background:#fff;font-size:16px;color:var(--ink);width:100%}
+.lnk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.lnk h3{font:700 15.5px/1.35 var(--sans)}
+.lnk p{margin:0;font-size:14.5px;color:var(--mut)}
+.lnk .lg{font-size:13px;font-weight:600;color:var(--pri)}
+.lnk .ll{font-weight:700}
+.note{font-size:14.5px;color:var(--mut)}
+body.wide main{max-width:1320px}
+#v-pres.on{display:flex;flex-direction:column;gap:12px}
+.deck{position:relative;container-type:size;height:calc(100dvh - 210px);min-height:420px;border-radius:24px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.sl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:max(10px,2.2cqmin);padding:max(18px,5cqmin) max(18px,7cqmin,calc((100cqw - 165cqh)/2));background:radial-gradient(circle at 92% 8%,#E1F5EE 0,transparent 32%),radial-gradient(circle at 4% 96%,#FBEBD3 0,transparent 30%)}
+.s-center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:max(8px,1.6cqmin)}
+.sl h1,.sl h2{margin:0}
+.kick{margin:0;font:700 max(13px,2.3cqmin)/1.3 var(--sans);color:var(--pri)}
+.mega{font-size:max(44px,12cqmin);line-height:1}
+.big{font-size:max(26px,6.4cqmin)}
+.big2{font-size:max(28px,7.4cqmin);line-height:1.12}
+.lead{margin:0;font-size:max(16px,3.2cqmin);color:var(--mut);max-width:110cqmin}
+.lead.small{font-size:max(14px,2.7cqmin)}
+.lead strong{color:var(--ink)}
+.gold{color:#BA7517}
+.up{animation:sup .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes sup{from{opacity:0;transform:translateY(24px)}}
+.pop{animation:spop .6s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+@keyframes spop{from{opacity:0;transform:scale(.6)}}
+.dr{stroke-dasharray:var(--len);animation:sdraw 1.2s ease-out both;animation-delay:var(--d,0s)}
+@keyframes sdraw{from{stroke-dashoffset:var(--len)}}
+.sprout-big{width:max(110px,22cqmin);height:auto}
+.leaf{transform-box:fill-box;transform-origin:bottom center;animation:sgrow .8s cubic-bezier(.3,1.4,.5,1) both}.l1{transform-origin:100% 100%;animation-delay:.9s}.l2{transform-origin:0 100%;animation-delay:1.1s}
+@keyframes sgrow{from{transform:scale(0)}}
+.words span{display:inline-block;animation:sup .6s both;animation-delay:var(--d)}
+.three{display:flex;align-items:stretch;gap:max(8px,2cqmin)}
+.pc{flex:1;background:#fff;border:1px solid var(--line);border-radius:max(14px,3cqmin);padding:max(14px,3cqmin);display:flex;flex-direction:column;gap:max(6px,1.2cqmin);box-shadow:0 8px 24px rgba(15,110,86,.07)}
+.pc .ico{flex:none;width:max(40px,8cqmin);height:max(40px,8cqmin);border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.pc .ico svg{width:55%;height:55%;fill:none;stroke:#0F6E56;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pc b{font:500 max(19px,3.6cqmin)/1.2 var(--serif)}
+.pc span{font-size:max(13.5px,2.5cqmin);color:var(--mut);line-height:1.4}
+.arrow{align-self:center;font-size:max(22px,4.5cqmin);color:#1D9E75}
+.stats{display:flex;gap:max(18px,6cqmin);flex-wrap:wrap}
+.stat .count{display:block;font:500 max(44px,12cqmin)/1 var(--serif);color:#0F6E56}
+.stat small{display:block;font-size:max(13.5px,2.7cqmin);color:var(--mut);max-width:max(160px,40cqmin);margin-top:6px}
+.three-s .stat .count{font-size:max(40px,10cqmin)}
+.crowd{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:max(3px,.8cqmin);width:min(100%,max(220px,70cqmin))}
+.crowd i{aspect-ratio:1;border-radius:50%;background:#CFE3D8;animation:spop .4s both;animation-delay:var(--d)}
+.crowd i.me{background:#BA7517;transform:scale(1.5)}
+.seed{display:flex;flex-wrap:wrap;align-items:center;gap:max(6px,1.4cqmin)}
+.pill2{padding:max(8px,1.4cqmin) max(14px,2.8cqmin);border-radius:999px;background:#0F6E56;color:#fff;font-size:max(15px,3.2cqmin);font-weight:700}
+.plus{font-size:max(18px,3.6cqmin);color:#BA7517}
+.treewrap{position:relative;width:100%;max-width:150cqmin;aspect-ratio:800/300;margin:0 auto}
+.tree{position:absolute;inset:0;width:100%;height:100%}
+.br{position:absolute;top:23%;transform:translate(-50%,-100%);width:22%;background:#fff;border:2px solid #1D9E75;border-radius:max(12px,2.4cqmin);padding:max(8px,1.4cqmin);text-align:center;display:flex;flex-direction:column;gap:2px}
+.br:nth-child(1){left:13.75%}.br:nth-child(2){left:37.5%}.br:nth-child(3){left:62.5%}.br:nth-child(4){left:86.25%}
+.br b{font-size:max(13px,2.4cqmin);line-height:1.2}.br span{font-size:max(12px,2.1cqmin);color:var(--goldt);font-weight:700}
+.root{position:absolute;left:50%;bottom:0;transform:translate(-50%,40%);background:#0F6E56;color:#fff;border-radius:999px;padding:max(8px,1.4cqmin) max(18px,3.6cqmin);font:500 max(16px,3cqmin) var(--serif)}
+.bar{position:relative;padding-top:max(22px,4.4cqmin);font-size:max(13.5px,2.6cqmin);color:var(--mut)}
+.bar::before,.bar i{content:"";position:absolute;top:0;left:0;right:0;height:max(12px,2.6cqmin);border-radius:99px;background:var(--soft)}
+.bar i{background:#1D9E75;transform-origin:left;animation:sfill 1.6s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+@keyframes sfill{from{transform:scaleX(0)}}
+@keyframes sfillv{from{transform:scaleY(0)}}
+.tl{position:relative;display:flex;justify-content:space-between;padding-top:6px}
+.tline{position:absolute;left:5%;right:5%;top:calc(6px + max(9px,1.5cqmin) - 2px);height:4px;border-radius:4px;background:#0F6E56;transform-origin:left;animation:sfill 2.2s ease-out both;animation-delay:var(--d)}
+.tp{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;width:12%;gap:4px}
+.tp i{width:max(18px,3cqmin);height:max(18px,3cqmin);border-radius:50%;background:#fff;border:4px solid #0F6E56;box-sizing:border-box}
+.tp:first-child i{background:#BA7517}
+.tp b{font-size:max(14px,2.6cqmin)}.tp span{font-size:max(12px,2.1cqmin);color:var(--mut);line-height:1.3}
+.vs{display:flex;gap:max(12px,3cqmin)}
+.opt{flex:1;position:relative;background:#fff;border:1px solid var(--line);border-radius:max(14px,3cqmin);padding:max(16px,3cqmin);display:flex;flex-direction:column;gap:max(4px,1cqmin)}
+.opt.rec{border:2px solid #1D9E75}
+.badge{position:absolute;top:0;left:max(16px,3cqmin);transform:translateY(-50%);background:#1D9E75;color:#fff;font-size:max(12px,2.1cqmin);font-weight:700;padding:3px 12px;border-radius:99px}
+.opt b{font:500 max(24px,5cqmin)/1.1 var(--serif)}.opt>span:not(.badge){font-size:max(13.5px,2.5cqmin);color:var(--mut)}
+.money{height:max(10px,2cqmin);border-radius:99px;background:var(--soft);overflow:hidden;margin-top:4px}
+.money i{display:block;height:100%;width:var(--w);border-radius:99px;background:#BA7517;transform-origin:left;animation:sfill 1.2s both;animation-delay:var(--d)}
+.opt strong{font-size:max(20px,4cqmin)}.opt small{font-size:max(12px,2.2cqmin);color:var(--mut)}
+.yn{display:flex;gap:max(12px,4cqmin)}.yn .col{flex:1}
+.yes,.no{margin:0 0 8px;font:700 max(18px,3.4cqmin) var(--sans);color:#0F6E56}.no{color:#C8463B}
+.it{margin:0 0 max(6px,1.2cqmin);font-size:max(14px,2.7cqmin);padding:max(8px,1.4cqmin) max(12px,2cqmin);background:#fff;border:1px solid var(--line);border-radius:max(10px,2cqmin)}
+.urg{display:flex;gap:max(12px,3cqmin)}
+.u{flex:1;background:var(--golds);border-radius:max(16px,3cqmin);padding:max(14px,3cqmin);display:flex;flex-direction:column;gap:2px}
+.u+.u{background:var(--soft)}
+.ud{font-weight:700;font-size:max(14px,2.6cqmin);color:var(--goldt)}
+.un{font:500 max(52px,13cqmin)/1 var(--serif);color:#7A4A0C}.u+.u .un{color:#0F6E56}
+.ul{font-size:max(14px,2.8cqmin);font-weight:700}.ut{font-size:max(14px,2.6cqmin);color:var(--mut)}
+.mocks{display:flex;gap:max(12px,3cqmin)}
+.mock{flex:1;display:flex;flex-direction:column;gap:4px}
+.mk{height:max(70px,14cqmin);border-radius:max(12px,2cqmin);background:var(--bg);border:1px solid var(--line);padding:max(8px,1.5cqmin);display:flex;flex-direction:column;justify-content:center;gap:max(5px,1cqmin)}
+.mk svg{width:100%;height:100%}
+.mk-row{height:max(8px,1.8cqmin);border-radius:99px;background:#CFE3D8}.mk-row.ok{background:#1D9E75}.mk-row.short{width:60%}
+.mock b{font:500 max(18px,3.4cqmin) var(--serif)}.mock span{font-size:max(13px,2.4cqmin);color:var(--mut)}
+.gobtn{margin-top:8px}
+.pctl{display:flex;align-items:center;gap:10px}
+.pctl .btn{min-width:130px}
+#pdots{flex:1;display:flex;justify-content:center;flex-wrap:wrap;gap:6px}
+.pd{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:#CFE3D8}
+.pd.on{background:#0F6E56;width:26px;border-radius:99px}
+#pn{font-size:14px;color:var(--mut);min-width:52px;text-align:center}
+@container (aspect-ratio < 1){
+ .three{flex-direction:column}.arrow{transform:rotate(90deg);font-size:20px;margin:-6px 0}
+ .pc{flex-direction:row;align-items:center;flex-wrap:wrap;padding:12px 14px;gap:4px 12px}.pc .ico{width:38px;height:38px}.pc>span:last-child{flex-basis:100%}
+ .crowd{display:none}
+ .tree{display:none}.treewrap{aspect-ratio:auto;padding-bottom:58px}.branches{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .br{position:static;transform:none;width:auto}
+ .root{left:50%;bottom:0;transform:translateX(-50%)}
+ .tl{flex-direction:column;gap:10px;padding:0 0 0 2px}
+ .tline{left:calc(2px + max(9px,1.5cqmin) - 2px);right:auto;top:6px;bottom:6px;width:4px;height:auto;transform-origin:top;animation-name:sfillv}
+ .tp{flex-direction:row;width:auto;text-align:left;gap:10px;align-items:center}.tp span{font-size:13px}
+ .vs,.yn,.urg{flex-direction:column}
+ .mocks{flex-direction:column;gap:8px}.mock{flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}.mk{width:84px;height:52px;flex:none}.mock span{flex-basis:calc(100% - 96px);margin-left:96px;margin-top:-6px}
+ .stats{gap:18px}
+}
+
+@container (aspect-ratio < 1) and (max-height: 470px){
+ .sl{gap:6px;padding:10px 14px}.arrow{display:none}.three{gap:6px}.pc{gap:2px 10px}.pc span{line-height:1.3}.lead.small{line-height:1.35}.big,.big2{line-height:1.1}
+ .big{font-size:22px}.big2{font-size:24px}.kick{font-size:12px}.lead{font-size:14px}.lead.small{font-size:13px}
+ .pc{padding:8px 12px}.pc .ico{width:30px;height:30px}.pc b{font-size:16px}.pc span{font-size:12.5px}.arrow{font-size:14px;margin:-8px 0}
+ .br{padding:6px}.br b{font-size:12px}.br span{font-size:11px}.branches{gap:6px}.treewrap{padding-bottom:46px}.root{font-size:14px;padding:6px 14px}
+ .opt{padding:7px 12px;gap:1px}.money{height:7px}.badge{font-size:10.5px;padding:1px 10px}.vs+.lead.small{font-size:12.5px}.opt strong{font-size:15px}.money{margin-top:2px}.opt b{font-size:19px}.opt>span,.opt small{font-size:12px}.opt strong{font-size:16px}.vs{gap:10px}
+ .yes,.no{font-size:15px;margin-bottom:4px}.it{font-size:12.5px;padding:5px 10px;margin-bottom:4px}.yn{gap:6px}
+ .u{padding:10px 12px}.un{font-size:40px}.urg{gap:8px}
+ .mk{width:64px;height:40px}.mock span{margin-left:76px;flex-basis:calc(100% - 76px)}.mock b{font-size:16px}.mocks{gap:5px}
+ .tp b{font-size:13px}.tp span{font-size:12px}.tl{gap:6px}
+}
+
+.camtop{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px}
+.camtitle h1{font-size:38px}
+.toggle{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--soft);flex:none}
+.toggle button{border:0;background:none;min-height:38px;padding:4px 18px;border-radius:999px;font-weight:700;color:var(--prit)}
+.toggle button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.camgrid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:24px;align-items:start}
+.camgrid.list{grid-template-columns:minmax(0,1fr);max-width:820px}
+.camgrid.list .stagecol,.camgrid.list #sub-cam{display:none}
+.side{position:sticky;top:84px;display:flex;flex-direction:column;max-height:calc(100vh - 150px)}
+.camgrid.list .side{position:static;max-height:none}
+.side .pane{flex:1;min-height:0;display:flex;flex-direction:column}
+.side .pg-body{overflow:auto;padding-right:4px}
+.camgrid.list .side .pg-body{overflow:visible}
+.howto{margin:10px 2px 0;font-size:15px;color:var(--mut)}
+.stage{position:relative;width:100%;container-type:inline-size;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#EEF7F2}
+.stage svg.bg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage .sky{transition:fill .8s}
+.st-dot{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border:0;background:none;padding:0;display:flex;align-items:center;justify-content:center}
+.st-dot i{display:block;width:12px;height:12px;border-radius:50%;border:2.5px solid #A9B7B0;background:#fff;transition:all .4s}
+.st-dot.done i{background:#0F6E56;border-color:#0F6E56}
+.st-dot.on i{width:22px;height:22px;background:#BA7517;border-color:#0F6E56}
+.st-lab{position:absolute;transform:translateX(-50%);font-size:11px;white-space:nowrap;color:#4D5F57;pointer-events:none}
+.st-lab.on{font-weight:800;color:var(--ink)}
+.maplab{position:absolute;font-size:13px;font-weight:700;color:var(--prit);pointer-events:none}
+.sprout{position:absolute;width:28px;height:34px;transform:translate(-50%,-128%);transition:left .7s cubic-bezier(.2,.8,.2,1),top .7s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.mot{position:absolute;transform:translate(-50%,-50%);border-radius:14px;border:1.5px solid #CFE3D8;background:#fff;color:var(--ink);text-align:left;padding:9px 12px;display:flex;flex-direction:column;gap:1px;transition:background .4s,border-color .4s}
+.mot.lit{background:#F2FBF7;border:2px solid #1D9E75}
+.mot.sel{border:2px solid #BA7517}
+.mot strong{font-size:clamp(11.5px,1.7cqw,15px);line-height:1.2}
+.mot span{font-size:clamp(10.5px,1.4cqw,12.5px);color:var(--mut);line-height:1.3}
+.focob{position:absolute;transform:translate(-50%,-50%);border-radius:24px;border:0;background:#0F6E56;color:#fff;padding:10px 14px;text-align:center}
+.focob.sel{outline:3px solid #BA7517}
+.focob small{display:block;font-size:11.5px;font-weight:600;color:#D6F3E8}
+.focob span{display:block;font:500 clamp(12px,1.9cqw,16px)/1.25 var(--serif)}
+.hy{stroke-dasharray:900;animation:grow 2.4s cubic-bezier(.3,.7,.2,1) both}
+@keyframes grow{from{stroke-dashoffset:900}}
+.tolist{display:none}
+.help{border:1.5px solid var(--pri);background:#fff;color:var(--pri);border-radius:999px;min-height:40px;padding:4px 14px;font-weight:700;font-size:14px}
+.gnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-top:12px}
+.gnav .n{font-size:14px;color:var(--mut);text-align:center}
+.gnav .btn:disabled{opacity:.3}
+.gill{width:100%;max-width:420px;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+.grow{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.grow b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--prit);display:flex;align-items:center;justify-content:center;font-size:14px}
+.big2 h1{font-size:34px}
+
+@media (max-width:899px){
+html,body{height:100%;overflow:hidden}
+body{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;height:100dvh}
+.top{position:static;padding:10px 16px}.brand span{font-size:18px}.brand svg{width:30px;height:30px}
+.nav{display:none}.today{margin-left:auto;font-size:12.5px}
+.phelp{display:inline-flex!important;min-height:36px;padding:2px 12px}
+.foot{position:static;padding:5px 14px;font-size:10.5px;line-height:1.35}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);background:#fff;padding:3px 6px calc(4px + env(safe-area-inset-bottom))}
+.tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;font-size:12.5px;font-weight:600;min-height:54px;border:0;background:none;border-radius:12px;color:var(--mut)}
+.tabs svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tabs button[aria-current=page]{color:var(--prit);background:var(--soft)}
+main,body.wide main{padding:12px 14px 8px;min-height:0;width:100%;overflow:hidden;max-width:none}
+.deck{height:auto;flex:1;min-height:0;border-radius:18px}
+.pctl .btn{min-width:0;padding:8px 14px}#pdots{display:none}
+.camtop{display:none}.tolist{display:inline-flex!important;align-items:center}#sub-cam .chip{padding:4px 14px}.lgw{display:none}
+.camgrid{display:flex;flex-direction:column;flex:1;min-height:0;gap:8px;align-items:stretch}.stagecol{width:100%}
+.stagecol{flex:none}.howto{display:none}
+.stage{max-width:calc(25dvh * 390 / 292);margin:0 auto;border-radius:16px}
+@media (max-height:720px){.stage{max-width:calc(20dvh * 390 / 292)}}
+.side{position:static;flex:1;min-height:0;max-height:none}
+.side .pg-body,.camgrid.list .side .pg-body{overflow:hidden;padding-right:0}
+.big2 h1{font-size:26px}
+.nav .help{display:none}
+#v-guia .gnav{flex:none;margin-top:6px}
+.view.on{display:flex;flex-direction:column;height:100%}
+.sub{margin-bottom:8px}
+.pane{flex:1;min-height:0;display:flex;flex-direction:column}
+.pg-body{flex:1;min-height:0;overflow:hidden}
+.pane.overflow .pg-body{overflow:auto}
+.blk{padding-bottom:9px}
+.big h1{font-size:28px}
+.title h2{font-size:24px}
+.para{font-size:15px}
+.next{padding:10px 14px}.next .tt{font-size:14px}.next .cd{font-size:17px}
+.item{padding:12px 14px}.item .when{width:74px;font-size:12.5px}
+.reader h2.st{font-size:24px}.reader h3{font-size:19px;margin-top:4px}
+.reader p,.li{font-size:15px}
+.ctrls{grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}
+.ctrls .q1{grid-column:1/-1}
+.ctrls input,.ctrls select{min-height:42px}
+}
+</style>
+<header class="top">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0F6E56"/><g fill="none" stroke="#E1F5EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(4 4)"><path d="M12 22V13"/><path d="M12 13c0-3.6-2.7-6.3-6.3-6.3C5.7 10.3 8.4 13 12 13z"/><path d="M12 13c0-2.9 2.2-5.4 5.4-5.4C17.4 10.5 15.2 13 12 13z"/><circle cx="12" cy="4.4" r="1.6"/></g></svg><span>El plan de Jenny</span></div>
+  <nav class="nav" aria-label="Secciones"><button data-go="pres">Presentación</button><button data-go="hoy">Hoy</button><button data-go="camino">Mi camino</button><button data-go="plan">El plan</button></nav>
+  <span class="today" id="today"></span>
+</header>
+<main>
+  <section class="view" id="v-hoy" aria-label="Hoy">
+    <div class="pane" id="p-hoy"><div class="pg-body"></div><div class="pg-ctl" hidden><button class="pg-prev">‹ Anterior</button><span class="pg-n"></span><button class="pg-next">Siguiente ›</button></div></div>
+  </section>
+  <section class="view" id="v-pres" aria-label="Presentación de la asesoría">
+    <div class="deck" id="deck" aria-live="polite"></div>
+    <div class="pctl"><button class="btn" style="background:#fff;color:var(--pri);border:1.5px solid var(--pri)" id="pprev">‹ Atrás</button><div id="pdots"></div><span id="pn"></span><button class="btn" id="pnext">Siguiente ›</button></div>
+  </section>
+  <section class="view" id="v-guia" aria-label="Cómo se usa">
+    <div class="pane" id="p-guia"><div class="pg-body"></div><div class="pg-ctl" hidden><button class="pg-prev">‹ Anterior</button><span class="pg-n"></span><button class="pg-next">Siguiente ›</button></div></div>
+    <div class="gnav"><button class="btn" style="background:#fff;color:var(--pri);border:1.5px solid var(--pri)" id="gprev">‹ Atrás</button><span class="n" id="gn"></span><button class="btn" id="gnext">Siguiente ›</button></div>
+  </section>
+  <section class="view" id="v-camino" aria-label="Mi camino">
+    <div class="camtop"><div class="camtitle"><h1>Mi camino</h1><p class="muted">Cada punto es una fecha. Toca uno para ver qué hacer.</p></div>
+      <div class="toggle" role="tablist" aria-label="Cómo ver tu camino"><button role="tab" data-cammode="mapa">Ver como mapa</button><button role="tab" data-cammode="lista">Ver como lista</button></div></div>
+    <div class="camgrid" id="camgrid">
+      <div class="stagecol"><div class="stage" id="stage"></div><p class="howto">Arriba están tus fechas, de hoy a 2029. Abajo, tus 4 formas de ganar y, al centro, tu foco. Las líneas verdes que bajan muestran a qué forma de ganar ayuda el paso elegido.</p></div>
+      <div class="side">
+        <div class="sub on" id="sub-cam"><button class="chip tolist" data-cammode="lista">☰ Lista</button><span class="ttl" id="cam-ttl"></span><button class="chip" id="cprev" aria-label="Fecha anterior">‹<span class="lgw"> Anterior</span></button><button class="chip" id="cnext" aria-label="Fecha siguiente"><span class="lgw">Siguiente </span>›</button></div>
+        <div class="pane" id="p-cam"><div class="pg-body"></div><div class="pg-ctl" hidden><button class="pg-prev">‹ Anterior</button><span class="pg-n"></span><button class="pg-next">Siguiente ›</button></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="v-plan" aria-label="El plan">
+    <div class="sub" id="sub-plan"><button class="back" id="pback">← Volver</button><span class="ttl" id="plan-ttl"></span><button class="chip" id="sprev" aria-label="Sección anterior">‹</button><button class="chip" id="snext" aria-label="Sección siguiente">›</button></div>
+    <div class="ctrls" id="ctrls">
+      <input class="q1" id="q" type="search" placeholder="Buscar: curso, institución, ley…" aria-label="Buscar un enlace" autocomplete="off">
+      <select id="g" aria-label="Tema"></select>
+      <select id="e" aria-label="Etiqueta"><option value="">Todas las etiquetas</option><option value="v">Verificado</option><option value="i">Inferido</option><option value="c">Por confirmar</option><option value="o">Sitio oficial</option></select>
+    </div>
+    <div class="pane reader" id="p-plan"><div class="pg-body"></div><div class="pg-ctl" hidden><button class="pg-prev">‹ Anterior</button><span class="pg-n"></span><button class="pg-next">Siguiente ›</button></div></div>
+  </section>
+</main>
+<footer class="foot">Este plan orienta decisiones; lo legal y tributario se confirma con un abogado o contador antes de actuar. · Fuentes consultadas el 16-12-2026.</footer>
+<nav class="tabs" aria-label="Secciones">
+  <button data-go="pres"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M10 8l4 2-4 2z"/></svg>Presentación</button>
+  <button data-go="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>Hoy</button>
+  <button data-go="camino"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18c6 0 2-6 8-6M16 12c2 0 2-3 2-4"/></svg>Mi camino</button>
+  <button data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 11h6M9 15h6"/></svg>El plan</button>
+</nav>
+<script>
+const U = {
+  lasotras: 'https://lasotras.cl/course/ley-karin-prevenir-denunciar-e-investigar-el-acoso-en-el-trabajo/',
+  chilemujeres: 'https://www.chilemujeres.cl/capacitaciones/',
+  rnpi: 'https://www.superdesalud.gob.cl/tramites/certificado-de-inscripcion-en-el-registro-nacional-de-prestadores-individuales/',
+  superv: 'https://www.chiletrabajos.cl/trabajo/3910696',
+  clinelia: 'https://clinelia.cl/empleos/psicologia-clinica-especializada',
+  clineliaGen: 'https://www.chiletrabajos.cl/trabajo/psicologo-a-clinico-a-adultos-atencion-online-3928829',
+  colegio: 'https://www.colpsi.cl/departamento-de-especialidades/',
+  wetman: 'https://www.vitalsource.com/products/written-exposure-therapy-for-ptsd-denise-m-sloan-brian-p-marx-v9781433844386',
+  uchile: 'https://uchile.cl/cursos/242470/ley-karin-investigacion-de-denuncias',
+  udd: 'https://postgrados.udd.cl/programas/curso-ley-karin-aspectos-practicos-en-la-investigacion-y-redaccion-del-informe-247194/',
+  wet: 'https://www.ptsd.va.gov/professional/continuing_ed/WET_state_science.asp',
+  cpt101: 'https://www.ptsd.va.gov/professional/continuing_ed/cognitive_processing_therapy101.asp',
+  opsviol: 'https://campus.paho.org/es/curso/respsistsalud-violenciamujeres',
+  opssui: 'https://campus.paho.org/es/curso/prevencion-de-autolesion-suicidio-APS',
+  opsml: 'https://campus.paho.org/es/curso/respuesta-medico-legal-violencia-sexual',
+  opssup: 'https://campus.paho.org/es/curso/Supervision-clinica_intervenciones-salud-mental',
+  uctrauma: 'https://educacioncontinua.uc.cl/programas/diplomado-en-trauma-y-duelo-desde-una-perspectiva-subjetiva-y-relacional/',
+  ucjur: 'https://educacioncontinua.uc.cl/programas/diplomado-en-psicologia-juridica-especializacion-en-evaluacion-psicologica-forense/',
+  fiscalia: 'https://www.fiscaliadechile.cl/sites/default/files/licitaciones/2025-07/PSICOLOG%20EXT_BASES%20GEN%20LICITACION%20PUB%20REGIST%20PERITOS%202024_2027.pdf',
+  dpp: 'https://portalperitos.dpp.cl/',
+  esachs: 'https://www.esachs.cl/noticias/noticia-detalle/2024/servicio-integral-de-asesor%C3%ADa-e-investigaci%C3%B3n-ley-karin',
+  enlacerh: 'https://enlacerh.cl/investigacion-ley-karin.html',
+  defensa: 'https://defensadeltrabajo.cl/abogado-laboral-empresa/prevencion-laboral/ley-karin/investigacion/',
+  indeed: 'https://cl.indeed.com/viewjob?jk=09a4af6d89817612',
+  chileprev: 'https://www.chileprevencion.cl/wp-content/uploads/2026/11/Tabla-valores-2026-ChilePrevencion.pdf',
+  bigcons: 'https://bigconsultores.cl/precios',
+  mercado: 'https://www.mercadopublico.cl/',
+  rnpidata: 'https://www.superdesalud.gob.cl/app/uploads/2026/10/boletin-n3-2026-rnpi-enero-septiembre-2026-1.pdf',
+  docfav: 'https://pro.docfav.com/es-cl/blog/cuanto-cobran-psicologos-por-sesion-chile',
+  ley21719: 'https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=1209272',
+  ley21855: 'https://www.bcn.cl/leychile/navegar?idLey=21855',
+  bps: 'https://bps.org.uk/faqs/what-professional-title-can-i-use',
+  rd1074: 'https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25029',
+  rd889: 'https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045',
+  facso: 'https://facso.uchile.cl/psicologia/postgrado--postitulo-y-eduacion-continua/diplomados-de-postitulo/peritaje-psicologico-forense-en-delitos-sexuales',
+  redclase: 'https://redcapacitacion.cl/curso/curso-de-ley-karin-online/16794',
+  reinsercion: 'https://www.reinsercion.cl/curso-ley-karin-personas/',
+  cptweb: 'https://cpt2.musc.edu/',
+  cealsm: 'https://www.suseso.gob.cl/613/w3-article-481067.html',
+  siiExt: 'https://www.sii.cl/preguntas_frecuentes/boleta_honorario_electr/001_120_3748.htm',
+  siiPpm: 'https://www.sii.cl/preguntas_frecuentes/declaracion_renta/001_140_0714.htm',
+  wise: 'https://wise.com/cl/',
+  cmf: 'https://www.cmfchile.cl/sitio/seil/pagina/rgpol/muestra_documento.php?ABH89548=37G70IE7IX10663J35MN4ABCIV864AJ35MNABPRXV864AABPRX64IBMABPRX',
+  empleosPub: 'https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx?filtro=areas'
+};
+
+// Etiquetas de evidencia en el texto: {v:...} verificado, {i:...} inferido, {c:...} por confirmar
+const SEMANA = [
+  { t: 'Inscríbete en LasOtras (gratis solo hasta el 31-12)', u: U.lasotras },
+  { t: 'Arma tu CV: sin él no hay postulación' },
+  { t: 'Confirma tu inscripción en el RNPI', u: U.rnpi },
+  { t: 'Postula a la supervisión clínica (cierra el lunes 21)', u: U.superv },
+  { t: 'Postula a Clinelia', u: U.clinelia },
+  { t: 'Pide certificados de funciones a SERNAM y al hospital' },
+  { t: 'Anota en la ficha el país de cada paciente del extranjero y emítele boleta a extranjero (solo si no reside en Chile; si reside, boleta normal)' },
+  { t: 'Consulta a un contador por los pagos de PayPal ya recibidos sin boleta' }
+];
+
+const CALENDARIO = [
+  { iso: '2026-12-21', d: 'Lun 21-12-2026', t: 'Expira el aviso de supervisión clínica', a: 'Postula con CV y RNPI', u: U.superv, exact: true },
+  { iso: '2026-12-31', d: 'Jue 31-12-2026', t: 'Último día para inscribirte gratis en LasOtras (después $59.990)', a: 'Inscríbete antes; tienes 30 días para terminarlo', u: U.lasotras, exact: true },
+  { iso: '2027-01-05', d: 'Mar 05-01-2027', t: 'Último momento razonable para decidir el curso U. de Chile', a: 'Decide según presupuesto', u: U.uchile, exact: true },
+  { iso: '2027-01-07', d: 'Jue 07-01-2027', t: 'Parte el curso U. de Chile (7, 12, 14 y 19 de enero)', a: 'Solo si decidiste tomarlo', u: U.uchile, exact: true },
+  { iso: '2027-01-17', d: 'Dom 17-01-2027', t: 'Entra en vigor en España el RD 1074/2026, que reemplaza al RD 889/2022', a: 'Nada: España sigue en rojo', u: U.rd1074, exact: true },
+  { iso: '2027-01-29', d: 'Vie 29-01-2027', t: 'Cierra la postulación al diplomado forense FACSO', a: 'No postular', u: U.facso, exact: true },
+  { iso: '2027-03-10', d: 'Mié 10-03-2027', t: 'Pronto pago del diplomado UC jurídico ($2.680.000)', a: 'Control 1: decide la línea forense antes de esta fecha', u: U.ucjur, exact: true },
+  { iso: '2027-03-31', d: 'Fines de marzo de 2027', t: 'Control 2: revisión del trimestre', a: 'Elige la línea principal de la etapa 2' },
+  { iso: '2027-05-15', d: 'Sáb 15-05-2027', t: 'Cierra la convocatoria especializada de Clinelia', a: 'Postula antes si calificas', u: U.clinelia, exact: true },
+  { iso: '2027-05-31', d: 'Lun 31-05-2027', t: 'Pronto pago del diplomado UC de trauma ($1.800.000)', a: 'Control 3: decide la línea de trauma antes de esta fecha', u: U.uctrauma, exact: true },
+  { iso: '2027-06-01', d: 'Junio de 2027', t: 'Alerta: vigila el llamado del registro de peritos de la Fiscalía; en 2024 la ventana duró 12 días', a: 'Carpeta lista antes de julio', u: U.fiscalia },
+  { iso: '2027-10-15', d: 'Vie 15-10-2027', t: 'Entra en vigor la Ley 21.719 de datos personales', a: 'Fichas y herramientas adecuadas', u: U.ley21719, exact: true },
+  { iso: '2027-10-22', d: 'Vie 22-10-2027', t: 'Vence el registro de peritos de la Fiscalía; la nueva licitación está {c:por confirmar}', a: 'Carpeta lista; vigila el llamado', u: U.fiscalia, exact: true }
+];
+
+const MOTORES = {
+  m1: { k: 'Motor 1', short: 'Empresas', t: 'Empresas (Ley Karin)', tk: '14-18 UF por investigación', ini: '1-3 meses', plan: [['s4', 'Ranking de oportunidades'], ['s9', 'Dónde postular'], ['s11', 'Riesgos']],
+    rows: [
+      ['Qué vende', 'Investigación externa de denuncias, talleres, protocolo de crisis.'],
+      ['Ticket de referencia', 'El mercado cobra 10-24 UF por investigación {v:verificado}; precio defendible para ti: 14-18 UF {i:inferido}. Relatoría vía OTEC: $25.000-$35.000/h {i:inferido}. Protocolo de crisis: $250.000-$300.000 {i:inferido}.'],
+      ['Riesgos psicosociales (CEAL-SM)', 'Documentos de protocolo: 9,5-32,3 UF según tamaño {v:verificado}. Pide un curso CEAL-SM de ≥16 h (costo {c:por confirmar}).'],
+      ['Primer ingreso', '1-3 meses.'],
+      ['Para partir', '$0 con talleres y prevención (LasOtras + ChileMujeres). Para investigar pesa más un curso universitario: tómalo con el primer cliente o con presupuesto. Página con 3 servicios a precio cerrado e inscripción en Mercado Público.'],
+      ['Cuidado', 'Nunca los dos roles con las mismas personas: no atiendas a las partes de una denuncia que investigaste, ni investigues donde atiendes a alguien.']
+    ],
+    links: [['Achs Servicios: 10-17 UF', U.esachs], ['Consultora desde 14 UF', U.enlacerh], ['Estudio jurídico: 24 UF', U.defensa], ['Relatoría $25.000-$35.000/h', U.indeed], ['Tarifario protocolo de crisis', U.chileprev], ['Precios CEAL-SM', U.bigcons], ['Curso U. de Chile', U.uchile], ['Mercado Público', U.mercado]] },
+  m2: { k: 'Motor 2', short: 'Honorarios', t: 'Honorarios y peritajes', tk: 'Fiscalía: 12 UF por informe', ini: '1-4 meses', plan: [['s9', 'Dónde postular'], ['s4', 'Ranking de oportunidades']],
+    rows: [
+      ['Qué vende', 'Supervisión clínica, Clinelia online, peritos de la Defensoría; Fiscalía si abre un nuevo registro.'],
+      ['Supervisión clínica', 'Aviso de posvención, principalmente remoto, hasta el 21-12. Pide RNPI. No publica renta {c:por confirmar}.'],
+      ['Clinelia', 'Honorarios online, sin mínimo semanal; la especializada cierra el 15-05-2027. Pago por sesión pactado {c:por confirmar}.'],
+      ['Defensoría', 'Inscripción continua en el portal, con Clave Única. El valor lo fija la Jefatura de Estudios regional por complejidad, con alza de hasta 20%.'],
+      ['Fiscalía', '12 UF por informe (~$498.000) + 5 UF por ratificación {v:verificado por Codex}. El registro vence el 22-10-2027; el nuevo llamado está {c:por confirmar}.'],
+      ['Empleo público bien pagado', 'SSMO $2,33 millones, CAV $2,82 millones, Hospital del Salvador $1,97 millones. Solo conviene en cargos de sobre $1,9 millones.'],
+      ['Primer ingreso', '1-4 meses.']
+    ],
+    links: [['Aviso de supervisión', U.superv], ['Clinelia especializada', U.clinelia], ['Clinelia general', U.clineliaGen], ['Portal de peritos DPP', U.dpp], ['Bases de la Fiscalía', U.fiscalia], ['Alertas Empleos Públicos', U.empleosPub]] },
+  m3: { k: 'Motor 3', short: 'Consulta', t: 'Consulta especializada', tk: '$45.000-$60.000 por sesión', ini: '1-3 meses', plan: [['s7', 'Rentabilidad de la consulta'], ['s8', 'Captación de pacientes']],
+    rows: [
+      ['Qué vende', 'Programa breve de trauma, acoso laboral, integración con clínicas de ketamina, grupos.'],
+      ['Precio recomendado', 'General: $45.000 online y $50.000 presencial, iguales en todos lados. Acoso laboral: $55.000-$60.000. No bajar el precio online para competir con plataformas.'],
+      ['Programa breve de trauma', 'WET, 5 sesiones, precio de paquete alrededor de $270.000 ($54.000 por sesión) {i:inferido}. Se publica después de formarte en el protocolo.'],
+      ['Grupos e integración', 'Grupo: 6 personas × $20.000 = $120.000 por sesión de 90 min. Integración junto a una clínica: lo fija el acuerdo (referencia $58.000-$80.000).'],
+      ['Potencial', '15 sesiones/semana × $45.000 ≈ $2,9 millones/mes.'],
+      ['Captación', 'Prioridad 1: 5 psiquiatras del sector oriente, con derivación en ambos sentidos.'],
+      ['Primer ingreso', '1-3 meses.']
+    ],
+    links: [['Manual WET', U.wetman], ['Curso WET (VA)', U.wet], ['CPTWeb 2.0', U.cptweb], ['Precios en Chile (Docfav)', U.docfav]] },
+  m4: { k: 'Motor 4', short: 'Internacional', t: 'Internacional en regla', tk: 'USD 50-60', ini: 'Ya existe: ordenarlo', plan: [['s6', 'Mercado internacional'], ['s2', 'Límites legales']],
+    rows: [
+      ['Qué vende', 'Hoy: pacientes online que viven afuera y pagan por PayPal. Crecer por pacientes ubicados en Chile, Reino Unido, supervisión a colegas y talleres no clínicos.'],
+      ['Qué ley manda', 'La del país donde está físicamente el paciente durante la sesión. Verde: Chile y Reino Unido. Rojo: Argentina, EE.UU., España, México, Colombia, Perú, Uruguay, Ontario y Quebec: no tomar pacientes nuevos y transición responsable en ~3 meses.'],
+      ['Boleta', 'Paciente sin domicilio ni residencia en Chile: boleta a extranjero, RUT 44.444.446-0 más su nombre. Residente en Chile que paga desde afuera: boleta normal con su RUT {v:verificado}.'],
+      ['Impuesto', 'Pagas el PPM: 15,25% en 2026, en el F29 de cada mes; sube a 16% en 2027 {i:inferido}.'],
+      ['Medio de pago', 'Wise para pagos recurrentes; PayPal solo para quien paga con tarjeta ocasionalmente. En USD 2.250, Wise deja ~$187.000 más que PayPal {i:inferido}.'],
+      ['Seguro', 'La póliza tipo excluye los reclamos hechos fuera de Chile, salvo una ampliación territorial expresa {v:verificado}.'],
+      ['Ticket', 'USD 50-60 por sesión {i:inferido}.']
+    ],
+    links: [['Boleta a extranjero (SII)', U.siiExt], ['PPM (SII)', U.siiPpm], ['Wise', U.wise], ['Títulos en Reino Unido (BPS)', U.bps], ['Póliza tipo (CMF)', U.cmf]] }
+};
+
+const FOCO = { k: 'Tu foco · la raíz', t: 'Trauma + violencia + acoso laboral + peritaje', plan: [['resumen', 'Resumen ejecutivo'], ['s1', 'Diagnóstico de capacidades'], ['s2', 'Límites legales']],
+  rows: [
+    ['El rumbo', 'No tienes que reinventarte: tienes que cobrar por lo que ya eres.'],
+    ['Por qué', 'Hay 109.007 psicólogos inscritos en Chile y la mediana online ya cayó a $28.000: competir como generalista es competir por precio. Tu combinación es escasa, con 15 años de ventaja en lo que la Ley Karin hoy exige a todas las empresas.'],
+    ['Cómo presentarte', 'Psicóloga clínica con 17 años de experiencia; trabaja en trauma, violencia y acoso laboral desde 2011.'],
+    ['La palabra «especialista»', 'Recién con una especialidad acreditada. Si basta la certificación del Colegio de Psicólogos o un diplomado está {c:por confirmar}: pregúntalo al Colegio antes de publicarlo.'],
+    ['Los cuatro motores', 'Se refuerzan entre sí: la misma especialidad vende en los cuatro.']
+  ],
+  links: [['109.007 inscritos (RNPI)', U.rnpidata], ['Mediana online $28.000', U.docfav], ['Certificación del Colegio', U.colegio]] };
+
+const PASOS = [
+  { s: 'Hoy', iso: '2026-12-16', d: 'Desde el 16-12-2026', season: 'ver', t: 'Ocho acciones para partir', b: 'Lo que abre todas las puertas. Márcalas a medida que avances: quedan guardadas en este navegador.', check: true, due: '2026-12-21', feeds: ['m1', 'm2', 'm4'], plan: [['resumen', 'Resumen ejecutivo']] },
+  { s: '21-12', iso: '2026-12-21', d: 'Lun 21-12-2026', season: 'ver', t: 'Cierra el aviso de supervisión clínica', b: 'Supervisor/a clínico/a de grupos de posvención, principalmente remoto. Pide registro vigente en la Superintendencia (RNPI), 2 años en grupos, crisis, conducta suicida y salud mental, y experiencia supervisando. No publica renta.', a: 'Postula con CV y RNPI.', ev: 'v', due: '2026-12-21', feeds: ['m2'], links: [['Aviso de supervisión', U.superv], ['Certificado RNPI', U.rnpi]], plan: [['s9', 'Dónde postular']] },
+  { s: '31-12', iso: '2026-12-31', d: 'Jue 31-12-2026', season: 'ver', t: 'Vence el curso gratis de LasOtras', b: 'Último día para inscribirte gratis en LasOtras (después $59.990). ~3 h 15 min, online, 30 días de acceso desde la inscripción, certificado digital con ≥70%. Abierto a cualquier persona.', a: 'Inscríbete antes: tienes 30 días para terminarlo. Suma el de ChileMujeres y Achs: gratis, ~3 h, certificado de aprobación.', ev: 'v', due: '2026-12-31', feeds: ['m1'], links: [['Inscripción LasOtras', U.lasotras], ['ChileMujeres y Achs', U.chilemujeres]], plan: [['s5', 'Ruta de formación']] },
+  { s: 'Ene-mar', iso: '2027-01-01', d: 'Enero a marzo de 2027', season: 'ver', t: 'Etapa 1: certifica lo que ya sabes hacer', b: '$0, ~55 h. VA: WET y CPT 101 (1 h cada uno, en inglés; la constancia desde Chile está {c:por confirmar}). OPS: violencia contra mujeres (3 h), suicidio (10 h), respuesta médico-legal (15 h) y supervisión clínica (25 h). Además, postula a la certificación del Colegio como psicóloga clínica ($90.000-$180.000).', a: 'A 2-3 horas semanales se termina en ~6 meses; para lograrlo en 3, hacen falta ~5 horas semanales. Resultado de las etapas 0 y 1: ~61 horas y hasta 8 certificados, a $0.', feeds: ['m2', 'm3'], links: [['WET (VA)', U.wet], ['CPT 101 (VA)', U.cpt101], ['OPS violencia', U.opsviol], ['OPS suicidio', U.opssui], ['OPS médico-legal', U.opsml], ['OPS supervisión', U.opssup], ['Certificación del Colegio', U.colegio]], plan: [['s5', 'Ruta de formación']] },
+  { s: '05-01', iso: '2027-01-05', d: 'Mar 05-01-2027', season: 'ver', t: 'Decide el curso U. de Chile', b: 'Ley Karin: investigación de denuncias. 12 h sincrónicas los días 7, 12, 14 y 19 de enero de 2027; $367.500 de lista y diploma digital. Hay un precio de $238.875 para afiliados a Caja Los Andes (vale solo si estás afiliada).', a: 'Tómalo solo si hay presupuesto; si no, LasOtras + ChileMujeres bastan para partir y el curso universitario se paga con el primer contrato de investigación.', ev: 'v', due: '2027-01-05', feeds: ['m1'], links: [['Curso U. de Chile', U.uchile], ['Curso UDD', U.udd]], plan: [['s5', 'Ruta de formación'], ['s13', 'Decisiones']] },
+  { s: '07-01', iso: '2027-01-07', d: 'Jue 07-01-2027', season: 'ver', t: 'Parte el curso U. de Chile', b: 'Clases los días 7, 12, 14 y 19 de enero.', a: 'Solo si decidiste tomarlo.', due: '2027-01-07', feeds: ['m1'], links: [['Curso U. de Chile', U.uchile]], plan: [['s12', 'Calendario']] },
+  { s: '17-01', iso: '2027-01-17', d: 'Dom 17-01-2027', season: 'ver', t: 'Nuevo reglamento en España', b: 'Entra en vigor en España el RD 1074/2026, que reemplaza al RD 889/2022.', a: 'Nada: España sigue en rojo.', due: '2027-01-17', feeds: ['m4'], links: [['RD 1074/2026', U.rd1074], ['RD 889/2022', U.rd889]], plan: [['s6', 'Mercado internacional']] },
+  { s: '29-01', iso: '2027-01-29', d: 'Vie 29-01-2027', season: 'ver', t: 'Cierra el diplomado forense FACSO', b: 'Diplomado FACSO en peritaje de delitos sexuales ($2,49 millones): presencial dos semestres, sin presupuesto y sin evidencia de demanda aún.', a: 'No postular. Si vas por lo forense, el diplomado UC es semipresencial y termina en octubre de 2027.', due: '2027-01-29', feeds: ['m2'], links: [['Diplomado FACSO', U.facso]], plan: [['s5', 'Ruta de formación']] },
+  { s: '10-03', iso: '2027-03-10', d: 'Mié 10-03-2027', season: 'oto', t: 'Control 1: ¿línea forense?', b: 'Pronto pago del Diplomado UC en Psicología Jurídica y Evaluación Forense: $2.680.000 (después $3.350.000). Del 04-05 al 23-10-2027, 372 horas (186 directas).', a: 'Elígelo solo si a inicios de marzo ya estás inscrita en la Defensoría con alguna señal de encargo, y hay financiamiento. La recomendación por defecto es trauma.', ev: 'v', due: '2027-03-10', feeds: ['m2'], links: [['Diplomado UC jurídico', U.ucjur], ['Portal de peritos DPP', U.dpp]], plan: [['s5', 'Etapa 3: trauma o forense'], ['s13', 'Decisiones']] },
+  { s: 'Mar', iso: '2027-03-31', d: 'Fines de marzo de 2027', season: 'oto', t: 'Control 2 y primer hito (3 meses)', b: 'Hito a 3 meses: CV y certificados de funciones listos · 6 a 8 certificados nuevos (según las horas disponibles) · 3 postulaciones a honorarios · inscrita como perita · 1 contrato con una empresa · 12 pacientes activos · 100% de las pacientes que pagan desde afuera con ubicación y boleta correcta · horas contadas y postulación a la certificación del Colegio presentada.', a: 'Revisión del trimestre: mira qué motor trajo ingresos y elige la línea principal de la etapa 2.', feeds: ['m1', 'm2', 'm3', 'm4'], plan: [['s10', 'Plan por horizonte']] },
+  { s: 'Abr-sep', iso: '2027-04-01', d: 'Abril a septiembre de 2027', season: 'oto', t: 'Etapa 2: profundiza donde hubo tracción', b: 'Solo con ingresos. Si traccionaron las empresas: curso universitario de investigación si no lo tomaste, y curso Ley Karin de 16 h (RedClase $32.000 o Reinserción Futuro $35.000) si una empresa u OTEC pide horas certificadas. Si fueron los riesgos psicosociales: curso de ≥16 h en CEAL-SM (costo {c:por confirmar}). Si fue la consulta de trauma: CPTWeb 2.0 (USD 40 {i:inferido}).', a: 'En cualquier caso, la certificación del Colegio ($90.000 colegiada · $180.000 no colegiada), mejor adelantada a enero-marzo.', feeds: ['m1', 'm2', 'm3'], links: [['RedClase', U.redclase], ['Reinserción Futuro', U.reinsercion], ['CEAL-SM (SUSESO)', U.cealsm], ['CPTWeb 2.0', U.cptweb], ['Certificación del Colegio', U.colegio]], plan: [['s5', 'Ruta de formación']] },
+  { s: '15-05', iso: '2027-05-15', d: 'Sáb 15-05-2027', season: 'oto', t: 'Cierra la convocatoria especializada de Clinelia', b: 'Especializada: 3 años ambulatorios y magíster, postítulo universitario de ≥2 años, CONAPC o certificación internacional. Acepta "salud mental ocupacional Ley 16.744 / SUSESO" como especialidad.', a: 'Postula antes si calificas; si no, entra por el aviso general y pregunta si acepta la certificación del Colegio.', due: '2027-05-15', feeds: ['m2'], links: [['Clinelia especializada', U.clinelia], ['Clinelia general', U.clineliaGen]], plan: [['s9', 'Dónde postular']] },
+  { s: '31-05', iso: '2027-05-31', d: 'Lun 31-05-2027', season: 'oto', t: 'Control 3: la línea de trauma', b: 'Pronto pago del Diplomado UC en Trauma y Duelo: $1.800.000 (después $2.250.000). Del 09-07 al 03-12-2027, 200 horas (100 directas), con supervisión clínica e intervisión.', a: 'Elígelo si a fines de mayo la consulta de trauma o las empresas muestran demanda, y hay financiamiento. Es la recomendación por defecto.', ev: 'v', due: '2027-05-31', feeds: ['m3', 'm1'], links: [['Diplomado UC en Trauma y Duelo', U.uctrauma]], plan: [['s5', 'Etapa 3: trauma o forense'], ['s13', 'Decisiones']] },
+  { s: 'Jun', iso: '2027-06-01', d: 'Junio de 2027', season: 'inv', t: 'Alerta: registro de peritos de la Fiscalía', b: 'Vigila el llamado: en 2024 la postulación duró solo 12 días (12 al 23 de agosto); se espera un llamado en jul-ago de 2027 {i:inferido}.', a: 'Carpeta lista antes de julio: juicios orales en que declaraste, docencia, postítulos y formación en delitos sexuales, género y violencia institucional.', feeds: ['m2'], links: [['Bases de la Fiscalía', U.fiscalia]], plan: [['s9', 'Dónde postular']] },
+  { s: '15-10', iso: '2027-10-15', d: 'Vie 15-10-2027', season: 'pri', t: 'Rige la Ley 21.719 de datos personales', b: 'La Ley 21.855 la postergó al 15-10-2027. Nada identificable en IA ni en planillas abiertas.', a: 'Fichas y herramientas adecuadas antes de esta fecha.', ev: 'v', due: '2027-10-15', feeds: ['m3', 'm4'], links: [['Ley 21.719', U.ley21719], ['Ley 21.855', U.ley21855]], plan: [['s2', 'Límites legales']] },
+  { s: '22-10', iso: '2027-10-22', d: 'Vie 22-10-2027', season: 'pri', t: 'Vence el registro de peritos de la Fiscalía', b: 'Vence el registro actual; la nueva licitación está {c:por confirmar}. Paga 12 UF por informe y 5 UF por ratificación en audiencia.', a: 'Carpeta lista; vigila el llamado.', due: '2027-10-22', feeds: ['m2'], links: [['Bases de la Fiscalía', U.fiscalia]], plan: [['s12', 'Calendario']] },
+  { s: 'Dic-27', iso: '2027-12-01', d: 'Diciembre de 2027', season: 'ver', t: 'Hito a 12 meses', b: '≥30% del ingreso desde empresas y peritajes · ≥$40.000 de ingreso promedio por hora trabajada · credencial mayor elegida y cursada o en curso · 1 alianza con una clínica de ketamina · carpeta lista para el próximo registro de la Fiscalía.', feeds: ['m1', 'm2', 'm3'], plan: [['s10', 'Plan por horizonte']] },
+  { s: 'Dic-29', iso: '2029-12-01', d: 'Diciembre de 2029', season: 'ver', t: 'Hito a 3 años', b: 'Referente en trauma laboral, con empresas que renuevan cada año, supervisión formal y una línea internacional en regla ≥15% del ingreso.', a: 'Metas propuestas.', feeds: ['m1', 'm2', 'm3', 'm4'], plan: [['s10', 'Plan por horizonte']] }
+];
+
+const DECISIONES = [
+  { n: 1, t: 'Presupuesto de formación', o: 'Escenarios de $0 a ~$3 millones.', r: 'Partir con la certificación del Colegio ($90.000-$180.000) y ~$36.000 (manual WET) si se puede; el curso U. de Chile (~$370.000) solo si hay caja hoy; si no, con el primer contrato. Lo recomendado: las tres compras, ~$494.000 (colegiada) - ~$584.000 (no colegiada).', f: '05-01-2027 (curso U. de Chile)', plan: ['s5', 'Escenarios de presupuesto'] },
+  { n: 2, t: 'Línea principal de 2027 (la eliges tú)', o: 'Trauma o forense.', r: 'Trauma, salvo que te entusiasme el peritaje y la Defensoría te dé encargos antes de marzo. Trauma profundiza lo que ya haces en consulta, sirve en los cuatro motores y cuesta menos ($1,8 millones). Forense es otro oficio: informes que se defienden ante un tribunal; cuesta más ($2,68 millones) y aleja de la consulta.', q: '¿Te ves más acompañando procesos de reparación, o evaluando y escribiendo informes para tribunales?', f: '10-03 (forense) o 31-05 (trauma)', plan: ['s5', 'Etapa 3: trauma o forense'] },
+  { n: 3, t: 'Pacientes que pagan desde afuera', o: 'Resuelta: atiendes online a pacientes que viven fuera de Chile y cobras por PayPal.', r: 'Boleta a extranjero (RUT 44.444.446-0) por cada pago, solo para no residentes; pasar de PayPal a Wise; y revisar en qué país vive cada una y aplicar el semáforo.', f: 'Enero 2027', plan: ['s6', 'Mercado internacional'] }
+];
+
+const SOLO_TU = 'Solo tú puedes responder: si estás inscrita en el RNPI, cuánto duró cada postítulo (UBO 2009, PUC 2012, Talca 2013) y cuántas horas a la semana puedes dedicar a estudiar.';
+
+const NO_CONVIENE = [
+  'Competir por precio online',
+  'Cargos de ~$1,3 millones por 44 h (~$6.900 la hora)',
+  'Pagar formación cara sin una oferta que la pida por escrito',
+  'Otro diplomado psicodélico',
+  'EMDR como diferenciador',
+  'Pauta pagada para lo psicodélico'
+];
+
+const ASESORIA = [
+  { t: '¿Qué es esta asesoría?', r: 'Un estudio hecho para ti, y una herramienta para llevarlo a la práctica.', c: [
+    'Es un estudio sobre tu carrera, hecho a pedido de Rodrigo. Mira qué sabes hacer, qué paga el mercado hoy, qué exige la ley y por dónde te conviene crecer.',
+    'El resultado es un plan de trabajo para 2026-2029 y esta herramienta, que lo ordena para que sepas qué hacer y cuándo.',
+    'La investigación la hicieron herramientas de inteligencia artificial que buscaron y leyeron fuentes públicas. Un revisor independiente la revisó dos veces. Las fuentes se consultaron el 16-12-2026.',
+    'No es un curso ni una promesa de resultados: es una guía para decidir mejor. Lo legal y tributario se confirma con un abogado o contador antes de actuar.'
+  ] },
+  { t: 'La pregunta de fondo', r: 'Cómo ganar más y mejor con lo que ya sabes hacer.', c: [
+    '¿Cómo ganar más y mejor con lo que ya sabes hacer, sin empezar de cero?',
+    'La respuesta corta del plan: **no tienes que reinventarte: tienes que cobrar por lo que ya eres.**',
+    'Hay 109.007 psicólogos inscritos en Chile y la mediana de lo que se cobra online ya cayó a $28.000. Competir como psicóloga general es competir por precio. Lo que te distingue es tu experiencia en trauma, violencia, acoso laboral y peritaje.'
+  ] },
+  { t: 'Qué se miró', r: 'Tu experiencia, la ley, el mercado y las fechas que importan.', c: [
+    'El plan tiene 15 secciones. En palabras simples, revisa:',
+    '* Lo que ya sabes hacer y lo que te falta (sección 1).',
+    '* Lo que la ley te permite y lo que no (sección 2).',
+    '* Lo que pasa en el mundo y si aplica en Chile (sección 3).',
+    '* Las oportunidades, ordenadas por cuánto pagan y cuánto calzan contigo (sección 4).',
+    '* Qué estudiar, en qué orden y cuánto cuesta (sección 5).',
+    '* Cómo atender en regla a pacientes que viven afuera (sección 6).',
+    '* Cuánto puede rendir tu consulta y cómo conseguir pacientes (secciones 7 y 8).',
+    '* Dónde postular, tus metas, los riesgos, las fechas y las decisiones pendientes (secciones 9 a 13).',
+    '* Cómo se verificó cada dato y todos los enlaces (secciones 14 y 15).'
+  ] },
+  { t: 'Qué se encontró', r: 'Tienes una combinación escasa, pero hoy no se nota en papel.', c: [
+    '**Tus fortalezas:** 17 años de clínica; fuiste pionera en acoso laboral y sexual en salud pública (2011); haces peritajes para tribunales; trabajaste 3 años en SERNAM y más de 5 en hospital público; haces mediación, supervisión y relatorías.',
+    '**La oportunidad:** la Ley Karin obliga a todas las empresas a prevenir e investigar el acoso. El primer año hubo 44.212 denuncias en la Dirección del Trabajo {i:inferido}. Llevas 15 años en exactamente eso.',
+    '**Lo que falta:** no hay CV actualizado; no tienes certificados recientes en trauma ni en Ley Karin; falta confirmar si estás inscrita en el RNPI; y tus precios no coinciden ($35.000 en Instagram, $45.000 en el sitio).'
+  ] },
+  { t: 'Qué se propone', r: 'Un foco, cuatro formas de ganar y estudiar primero gratis.', c: [
+    '**Un foco:** trauma, violencia, acoso laboral y peritaje.',
+    '**Cuatro formas de ganar, que se refuerzan entre sí:** empresas (Ley Karin), honorarios y peritajes, consulta especializada, y pacientes en el extranjero en regla.',
+    '**Estudiar primero lo gratis:** hasta 8 certificados en unos 3 meses, a $0. Pagar formación cara solo cuando un cliente o una oferta la pida por escrito.',
+    '**Una decisión en 2027:** profundizar en trauma (lo recomendado) o en lo forense. La eliges tú, con datos de los primeros meses.'
+  ] },
+  { t: 'Lo que la ley permite (y lo que no)', r: 'Lo básico para trabajar tranquila.', c: [
+    '* **Sí puedes:** hacer psicoterapia, psicodiagnóstico y teleatención, con ficha y consentimiento.',
+    '* **No puedes:** hacer diagnóstico ni tratamiento médico, ni recetar o ajustar fármacos: eso es del psiquiatra.',
+    '* **Investigar una denuncia de Ley Karin:** sí, como tercera contratada por la empresa, siempre que no tengas vínculo con las partes.',
+    '* **Perita y terapeuta:** nunca los dos roles con la misma persona.',
+    '* **La palabra «especialista»:** solo con una especialidad acreditada. Si basta la certificación del Colegio está {c:por confirmar}.',
+    '* **Pacientes que viven afuera:** manda la ley del país donde está la persona. Chile y Reino Unido están en verde; Argentina, EE.UU. y España, en rojo.'
+  ] },
+  { t: 'Cómo leer los datos', r: 'Cada dato dice qué tan seguro es.', c: [
+    'Cada cifra del plan lleva una etiqueta que dice cuánto puedes confiar en ella:',
+    '* {v:verificado}: alguien abrió la fuente y comprobó el dato.',
+    '* {i:inferido}: viene de una búsqueda o de una deducción; conviene revisarlo antes de usarlo.',
+    '* {c:por confirmar}: falta confirmarlo; nunca se presenta como un hecho.',
+    'Los precios y las fechas cambian: todo se consultó el 16-12-2026. Antes de pagar o postular, abre el enlace y revisa que siga igual.'
+  ] },
+  { t: 'Cómo seguir', r: 'Cinco pasos, uno a la vez.', c: [
+    '* **1. Esta semana:** haz las 8 tareas de «Hoy». Lo más urgente: la supervisión clínica (cierra el 21-12) y LasOtras gratis (hasta el 31-12).',
+    '* **2. Responde a Rodrigo tres cosas:** si estás inscrita en el RNPI, cuánto duró cada postítulo (UBO 2009, PUC 2012, Talca 2013) y cuántas horas a la semana puedes dedicar a estudiar.',
+    '* **3. Enero a marzo:** los cursos gratis y la certificación del Colegio.',
+    '* **4. Marzo y mayo:** dos controles para decidir entre trauma y forense (10-03 y 31-05).',
+    '* **5. Siempre:** lo legal y tributario, con un abogado o contador antes de actuar.'
+  ] },
+  { t: 'Palabras que vas a encontrar', r: 'Un glosario corto, en simple.', c: [
+    '* **Ley Karin:** la Ley 21.643. Obliga a las empresas a prevenir, investigar y sancionar el acoso laboral, el acoso sexual y la violencia en el trabajo.',
+    '* **Investigación de denuncia:** cuando alguien denuncia acoso, la empresa debe investigar; puede contratar a una persona externa especializada.',
+    '* **RNPI:** el Registro Nacional de Prestadores Individuales de la Superintendencia de Salud. Varios empleos lo piden como requisito.',
+    '* **Peritaje:** evaluar a una persona para un juicio y escribir un informe que se defiende ante un tribunal.',
+    '* **Defensoría y Fiscalía:** la Defensoría Penal Pública defiende a los imputados; la Fiscalía investiga y acusa. Las dos contratan peritos externos y pagan por informe.',
+    '* **Honorarios:** trabajo pagado por servicio prestado, sin contrato de planta; se cobra con boleta de honorarios.',
+    '* **UF:** Unidad de Fomento, una unidad que se reajusta con la inflación. Por ejemplo, 12 UF son ~$498.000.',
+    '* **OTEC:** empresa que dicta capacitaciones a otras empresas.',
+    '* **CEAL-SM:** el cuestionario con que las empresas miden los riesgos psicosociales de su gente.',
+    '* **Mutualidad:** organización que cubre accidentes y enfermedades del trabajo, como la Achs.',
+    '* **WET y CPT:** dos tratamientos breves para el trauma con respaldo científico. WET dura 5 sesiones.',
+    '* **OPS:** Organización Panamericana de la Salud; ofrece cursos gratis con certificado.',
+    '* **PPM:** el pago provisional mensual, un anticipo del impuesto anual: 15,25% en 2026.',
+    '* **Wise:** servicio para recibir pagos del extranjero; deja más dinero que PayPal en pagos recurrentes.'
+  ] }
+];
+
+</script>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich = s => esc(s).replace(/\{([vic]):([^}]+)\}/g, (m, k, t) => `<span class="ev${k === 'v' ? '' : ' ev-' + k}">${t}</span>`);
+const plain = s => String(s).replace(/\{[vic]:([^}]+)\}/g, '$1');
+const narrow = () => matchMedia('(max-width:899px)').matches;
+const SPLIT = /(?<=[.:;·])\s+(?=[A-Za-zÁÉÍÓÚÑáéíóúñ¿«(<0-9~$≥])/;
+function balanced(h) { for (const t of ['strong', 'em', 'a', 'span', 'code']) { const o = (h.match(new RegExp('<' + t + '[\\s>]', 'g')) || []).length, c = (h.match(new RegExp('</' + t + '>', 'g')) || []).length; if (o !== c) return false; } return true; }
+function splitHTML(h) { const raw = h.split(SPLIT), out = []; let cur = ''; for (const r of raw) { cur = cur ? cur + ' ' + r : r; if (balanced(cur)) { out.push(cur); cur = ''; } } if (cur) out.push(cur); return out; }
+function textBlock(cls, inner, pre) { const ch = splitHTML(inner); const h = `<div class="blk${cls ? ' ' + cls : ''}">${pre || ''}<p class="para">${inner}</p></div>`; return ch.length > 1 ? { h, parts: ch.map((c, i) => `<div class="blk${cls ? ' ' + cls : ''}">${i ? '' : (pre || '')}<p class="para">${c}</p></div>`) } : h; }
+const NAMES = { m1: 'Empresas (Ley Karin)', m2: 'Honorarios y peritajes', m3: 'Consulta especializada', m4: 'Pacientes en el extranjero' };
+const LEG = '<div class="legend"><span>Cómo leer las etiquetas:</span><span class="ev">verificado</span><span>se abrió la fuente;</span><span class="ev ev-i">inferido</span><span>deducción, conviene revisarla;</span><span class="ev ev-c">por confirmar</span><span>falta confirmarlo. Detalle en la sección 14.</span></div>';
+let DATA = null;
+const st = { view: 'hoy', pi: 0, ac: -1, cam: -1, camMode: 'mapa', mot: '', gi: 0, plan: 'menu', sec: 'resumen', q: '', g: '', e: '' };
+const SHORT = { m1: 'Empresas', m2: 'Honorarios', m3: 'Consulta', m4: 'Extranjero' };
+const SKY = { ver: '#FBF3E4', oto: '#F4EBDD', inv: '#E8F0EE', pri: '#E6F4EA' };
+
+function todayUTC() { const n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); }
+function isoUTC(iso) { const p = iso.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+function days(iso) { return Math.round((isoUTC(iso) - todayUTC()) / 864e5); }
+function dlabel(iso) { const d = days(iso); return d > 1 ? `faltan ${d} días` : d === 1 ? 'es mañana' : d === 0 ? 'es hoy' : 'ya pasó'; }
+function seasonOf(iso) { const [y, m] = iso.split('-').map(Number); if (m === 12) return `Verano ${y}-${String(y + 1).slice(2)}`; if (m <= 2) return `Verano ${y - 1}-${String(y).slice(2)}`; if (m <= 5) return `Otoño ${y}`; if (m <= 8) return `Invierno ${y}`; return `Primavera ${y}`; }
+const curStep = () => { const i = PASOS.findIndex(p => days(p.iso) >= 0); return i < 0 ? PASOS.length - 1 : i; };
+
+const KEY = 'mapaJenny.semana.v1';
+let done = {};
+try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+function saveDone() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+const nDone = () => SEMANA.filter((x, i) => done[i]).length;
+const GKEY = 'mapaJenny.guia.v1';
+const seen = () => { try { return localStorage.getItem(GKEY) === '1'; } catch (e) { return true; } };
+function setSeen() { try { localStorage.setItem(GKEY, '1'); } catch (e) {} }
+
+// ---------- páginas: en el celular cada pantalla cabe entera
+function setBlocks(id, blocks, keep) { const p = document.getElementById(id); p._b = blocks.filter(Boolean); if (!keep) p._p = 0; p._anchor = null; layout(p); }
+const html = b => typeof b === 'string' ? b : b.h;
+function layout(p) {
+  if (!p || !p._b) return;
+  const body = p.querySelector('.pg-body'), ctl = p.querySelector('.pg-ctl');
+  if (!narrow()) { ctl.hidden = true; p.classList.remove('overflow'); body.innerHTML = p._b.map(html).join(''); p._pages = null; bind(p); if (p._anchor) { const el = document.getElementById(p._anchor); el && el.scrollIntoView({ block: 'start' }); p._anchor = null; } return; }
+  if (!p.offsetParent) return;
+  ctl.hidden = true;
+  let pages = cut(p, body);
+  if (pages.length > 1) { ctl.hidden = false; pages = cut(p, body); }
+  p._pages = pages;
+  if (p._anchor) { const i = pages.findIndex(pg => pg.some(h => h.includes(`id="${p._anchor}"`))); if (i >= 0) p._p = i; p._anchor = null; }
+  p._p = Math.max(0, Math.min(p._p || 0, pages.length - 1));
+  show(p);
+}
+function cut(p, body) {
+  const avail = body.clientHeight - 4, m = document.createElement('div');
+  m.className = 'pg-body'; m.setAttribute('aria-hidden', 'true');
+  m.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;width:${body.clientWidth}px;height:auto;flex:none;overflow:visible`;
+  p.appendChild(m);
+  const list = p._b.slice(), pages = []; let cur = [];
+  for (let i = 0; i < list.length; i++) {
+    const b = list[i], h = html(b);
+    m.insertAdjacentHTML('beforeend', h);
+    if (m.scrollHeight > avail) {
+      if (cur.length) { pages.push(cur); cur = []; m.innerHTML = h; }
+      if (m.scrollHeight > avail && b.parts) { list.splice(i, 1, ...b.parts); i--; m.innerHTML = ''; continue; }
+    }
+    cur.push(h);
+  }
+  if (cur.length) pages.push(cur);
+  m.remove();
+  return pages.length ? pages : [[]];
+}
+function show(p) {
+  const body = p.querySelector('.pg-body'), n = p._pages.length;
+  body.innerHTML = p._pages[p._p].join(''); body.scrollTop = 0;
+  p.classList.toggle('overflow', body.scrollHeight > body.clientHeight + 2);
+  p.querySelector('.pg-n').textContent = `Página ${p._p + 1} de ${n}`;
+  p.querySelector('.pg-prev').disabled = p._p === 0;
+  p.querySelector('.pg-next').disabled = p._p === n - 1;
+  bind(p);
+}
+function turn(p, d) { if (!p._pages) return; const k = p._p + d; if (k < 0 || k >= p._pages.length) return; p._p = k; show(p); }
+let tx = null;
+document.addEventListener('touchstart', e => { const b = e.target.closest('.pg-body'); tx = b ? [e.touches[0].clientX, e.touches[0].clientY, b.closest('.pane')] : null; }, { passive: true });
+document.addEventListener('touchend', e => { if (!tx) return; const dx = e.changedTouches[0].clientX - tx[0], dy = e.changedTouches[0].clientY - tx[1]; if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) turn(tx[2], dx < 0 ? 1 : -1); tx = null; }, { passive: true });
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (st.view === 'camino') buildStage(); $$('.view.on .pane').forEach(layout); }, 160); });
+function bind(p) { p.querySelectorAll('.chk input').forEach(inp => inp.onchange = () => { done[inp.dataset.k] = inp.checked; saveDone(); renderHoy(true); if (st.cam >= 0 && PASOS[st.cam].check) renderCamino(true); }); }
+
+// ---------- piezas
+function checkBlocks(ctx) {
+  const n = nDone();
+  return [`<div class="blk"><div class="prog" aria-live="polite">${n} de 8 hechas<i><b style="width:${n / 8 * 100}%"></b></i></div></div>`,
+    ...SEMANA.map((x, i) => { const id = `chk-${ctx}-${i}`; return `<div class="blk"><div class="chk"><input type="checkbox" id="${id}" data-k="${i}" ${done[i] ? 'checked' : ''}><label for="${id}">${esc(x.t)}</label>${x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Abrir ↗</a>` : ''}</div></div>`; })];
+}
+function linksBlock(links, label) {
+  if (!links || !links.length) return '';
+  const ch = (l, first) => `<div class="blk">${first ? `<p class="lab">${label || 'Enlaces útiles'}</p>` : ''}<div class="links">${l.map(([t, u]) => `<a class="lchip" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`).join('')}</div></div>`;
+  const parts = []; for (let i = 0; i < links.length; i += 2) parts.push(ch(links.slice(i, i + 2), i === 0));
+  return links.length > 2 ? { h: ch(links, true), parts } : ch(links, true);
+}
+const secTitle = id => { const s = DATA.sections.find(x => x.id === id); return s ? s.title : id; };
+function planRefs(refs) {
+  if (!refs || !refs.length) return '';
+  const bt = ([s, t]) => `<button class="chip" data-sec="${s}" data-at="${esc(t)}">${esc(secTitle(s))} ›</button>`;
+  const h = `<div class="blk"><p class="lab">Para leerlo completo</p><div class="links">${refs.map(bt).join('')}</div></div>`;
+  return refs.length > 1 ? { h, parts: refs.map((r, i) => `<div class="blk">${i ? '' : '<p class="lab">Para leerlo completo</p>'}<div class="links">${bt(r)}</div></div>`) } : h;
+}
+const item = (attrs, strong, small, extra, cls) => `<div class="blk"><button class="item${cls ? ' ' + cls : ''}" ${attrs}>${extra || ''}<span class="tx"><strong>${strong}</strong>${small ? `<small>${small}</small>` : ''}</span><span class="go" aria-hidden="true">›</span></button></div>`;
+
+// ---------- HOY
+function renderHoy(keep) {
+  const f = new Date().toLocaleDateString('es-CL', { weekday: 'long', day: 'numeric', month: 'long' });
+  const next = CALENDARIO.filter(c => days(c.iso) >= 0).slice(0, 3);
+  const b = [`<div class="blk big"><h1>Hola, Jenny</h1><p class="muted">Hoy es ${esc(f)}. Esto es lo que viene.</p></div>`];
+  if (!seen()) b.push(item('data-go="pres"', '¿Primera vez? Mira la presentación', 'De qué se trata todo esto, en 15 diapositivas'));
+  next.forEach((c, i) => b.push(`<div class="blk"><div class="next${i === 0 ? ' urg' : ''}"><b>${esc(c.d)}</b><span class="cd">${c.exact ? dlabel(c.iso) : ''}</span><span class="tt">${c.u ? `<a href="${esc(c.u)}" target="_blank" rel="noopener noreferrer">${rich(c.t)}</a>` : rich(c.t)}. ${esc(c.a)}.</span></div></div>`));
+  if (!next.length) b.push('<div class="blk"><p class="muted">No quedan fechas del calendario por delante.</p></div>');
+  b.push(`<div class="blk"><h2 class="h2">Tus tareas de esta semana</h2></div>`);
+  b.push(...checkBlocks('hoy'));
+  b.push(`<div class="blk"><button class="btn" data-go="camino">Ver mi camino completo →</button></div>`);
+  setBlocks('p-hoy', b, keep);
+}
+
+// ---------- MI CAMINO: mapa claro + detalle
+const GEO = {
+  wide: { W: 880, H: 600, G: 300, x0: 46, x1: 834, y: k => 258 - 7.2 * k - 9 * Math.sin(.9 * k), my: 392, mx: [110, 330, 550, 770], mw: 200, mh: 40, foco: [440, 528, 270], sun: [866, 300, 72], c1: 30, c2: 24, labels: true },
+  thin: { W: 390, H: 292, G: 150, x0: 16, x1: 374, y: k => 128 - 3.2 * k - 5 * Math.sin(.9 * k), my: 190, mx: [49, 147, 243, 341], mw: 90, mh: 22, foco: [195, 254, 120], sun: [384, 150, 40], c1: 10, c2: 8, labels: false }
+};
+let geo = null;
+const P = (v, t) => (v / t * 100).toFixed(3) + '%';
+const pts = () => PASOS.map((p, k) => [geo.x0 + (geo.x1 - geo.x0) * k / (PASOS.length - 1), geo.y(k)]);
+function smooth(a) { let d = `M${a[0][0].toFixed(1)} ${a[0][1].toFixed(1)}`; for (let k = 0; k < a.length - 1; k++) { const p0 = a[Math.max(k - 1, 0)], p1 = a[k], p2 = a[k + 1], p3 = a[Math.min(k + 2, a.length - 1)]; d += ` C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)} ${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)} ${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`; } return d; }
+function buildStage(force) {
+  const el = $('#stage'); if (!el || st.camMode !== 'mapa') return;
+  const w = el.clientWidth || 800, g = (narrow() || w < 640) ? GEO.thin : GEO.wide;
+  if (g === geo && el.childElementCount && !force) { updateStage(); return; }
+  geo = g; const { W, H, G } = g, A = pts(), path = smooth(A), mids = ['m1', 'm2', 'm3', 'm4'], [fx, fy, fw] = g.foco;
+  el.style.aspectRatio = `${W} / ${H}`;
+  const hy = mids.map((m, i) => `<path class="hy" d="M${fx} ${fy - 24} C ${fx} ${(fy + g.my) / 2} ${g.mx[i]} ${(fy + g.my) / 2 + 10} ${g.mx[i]} ${g.my + g.mh}" stroke="#7CCBAE" stroke-width="${g.labels ? 2 : 1.5}" style="animation-delay:${i * .1}s"/>`).join('');
+  let h = `<svg class="bg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+    <rect class="sky" id="sky" x="0" y="0" width="${W}" height="${G}" style="fill:${SKY.ver}"/>
+    <circle cx="${g.sun[0]}" cy="${g.sun[1]}" r="${g.sun[2]}" fill="#F6DDB3"/>
+    <rect x="0" y="${G}" width="${W}" height="${H - G}" fill="#EEF7F2"/><rect x="0" y="${G}" width="${W}" height="3" fill="#CDBF9F"/>
+    <path d="${path}" fill="none" stroke="#E3D8C3" stroke-width="${g.labels ? 5 : 4}" stroke-linecap="round"/>
+    <path id="prog" d="${path}" pathLength="100" fill="none" stroke="#0F6E56" stroke-width="${g.labels ? 5 : 4}" stroke-linecap="round" stroke-dasharray="0 100" style="transition:stroke-dasharray .7s"/>
+    <g fill="none" stroke-linecap="round" id="roots"></g><g fill="none" stroke-linecap="round">${hy}</g></svg>`;
+  h += g.labels ? `<span class="maplab" style="left:${P(24, W)};top:${P(18, H)}">Tus fechas, de hoy a 2029 →</span><span class="maplab" style="left:${P(24, W)};top:${P(470, H)}">Tus 4 formas de ganar ↑</span><span class="maplab" style="right:${P(12, W)};top:${P(G - 26, H)};color:#7A4A0C">2029</span>`
+    : `<span class="maplab" style="left:${P(10, W)};top:${P(6, H)};font-size:11px">Tus fechas →</span>`;
+  A.forEach(([x, y], k) => {
+    const p = PASOS[k];
+    h += `<button class="st-dot" data-step="${k}" style="left:${P(x, W)};top:${P(y, H)}" aria-label="${esc(p.d)}: ${esc(p.t)}" ${g.labels ? '' : 'tabindex="-1"'}><i></i></button>`;
+    if (g.labels) h += `<span class="st-lab" data-lab="${k}" style="left:${P(x, W)};top:${P(k % 2 ? y - 32 : y + 14, H)}">${esc(p.s)}</span>`;
+  });
+  if (!g.labels) h += `<span class="st-lab on" id="curlab"></span>`;
+  h += `<div class="sprout" id="sprout" aria-hidden="true"><svg width="28" height="34" viewBox="0 0 28 34"><path d="M14 33V16" stroke="#0F6E56" stroke-width="2.4" stroke-linecap="round"/><path d="M14 17c0-5-4-9-10-9 0 5 4 9 10 9z" fill="#1D9E75"/><path d="M14 15c0-4 3-7 8-7 0 4-3 7-8 7z" fill="#1D9E75"/><circle cx="14" cy="5" r="3" fill="#BA7517"/></svg></div>`;
+  mids.forEach((m, i) => { h += `<button class="mot" data-mot="${m}" style="left:${P(g.mx[i], W)};top:${P(g.my, H)};width:${P(g.mw, W)};${g.labels ? '' : 'padding:4px;align-items:center;text-align:center;border-radius:10px;min-height:42px;justify-content:center'}"><strong>${esc(g.labels ? NAMES[m] : SHORT[m])}</strong>${g.labels ? `<span>${esc(MOTORES[m].tk)}</span>` : ''}</button>`; });
+  h += `<button class="focob" data-mot="foco" style="left:${P(fx, W)};top:${P(fy, H)};width:${P(fw, W)};${g.labels ? '' : 'padding:6px 8px;border-radius:999px;min-height:38px'}">${g.labels ? `<small>Tu foco: de aquí nace todo</small><span>${esc(FOCO.t)}</span>` : 'Tu foco'}</button>`;
+  el.innerHTML = h;
+  updateStage();
+}
+function updateStage() {
+  if (!geo || !$('#sky')) return;
+  const { W, H, G } = geo, A = pts(), k = st.cam, p = PASOS[k], mids = ['m1', 'm2', 'm3', 'm4'];
+  $('#sky').style.fill = SKY[p.season];
+  $('#prog').setAttribute('stroke-dasharray', `${(k / (PASOS.length - 1) * 100).toFixed(2)} 100`);
+  const sp = $('#sprout'); sp.style.left = P(A[k][0], W); sp.style.top = P(A[k][1], H);
+  $$('.st-dot').forEach(b => { const i = +b.dataset.step; b.classList.toggle('on', i === k); b.classList.toggle('done', i < k); b.setAttribute('aria-pressed', String(i === k)); });
+  $$('.st-lab[data-lab]').forEach(l => l.classList.toggle('on', +l.dataset.lab === k));
+  const cl = $('#curlab'); if (cl) { cl.textContent = p.s; cl.style.left = P(Math.min(Math.max(A[k][0], 30), W - 30), W); cl.style.top = P(A[k][1] + 12, H); }
+  let r = '';
+  PASOS.forEach((q, j) => { if (!geo.labels && j !== k) return; q.feeds.forEach(m => { const i = mids.indexOf(m), mx = geo.mx[i], top = geo.my - geo.mh, lit = j === k, [x, y] = A[j];
+    r += `<path d="${lit ? `M${x.toFixed(1)} ${(y + 9).toFixed(1)} L${x.toFixed(1)} ${G} ` : `M${x.toFixed(1)} ${G} `}C${x.toFixed(1)} ${G + geo.c1} ${mx} ${top - geo.c2} ${mx} ${top}" stroke="${lit ? '#0F6E56' : '#B9E0D0'}" stroke-width="${lit ? 2.6 : 1}" ${lit ? '' : 'stroke-dasharray="3 5"'}/>`; }); });
+  $('#roots').innerHTML = r;
+  $$('.mot').forEach(b => { b.classList.toggle('lit', p.feeds.includes(b.dataset.mot)); b.classList.toggle('sel', st.mot === b.dataset.mot); });
+  const f = $('.focob'); if (f) f.classList.toggle('sel', st.mot === 'foco');
+}
+function renderCamino(keep) {
+  const cur = curStep();
+  if (st.cam < 0 || st.cam == null || st.cam >= PASOS.length) st.cam = cur;
+  $$('[data-cammode]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.cammode === st.camMode)));
+  $('#camgrid').classList.toggle('list', st.camMode === 'lista');
+  if (st.camMode === 'lista') {
+    const b = [`<div class="blk">${narrow() ? '<button class="chip" data-cammode="mapa" style="margin-bottom:6px">← Ver como mapa</button>' : ''}<p class="muted" style="margin:0">Desde hoy hasta 2029, paso a paso. Toca uno para ver qué hacer.</p></div>`];
+    let season = '';
+    PASOS.forEach((p, k) => {
+      const s = seasonOf(p.iso); if (s !== season) { season = s; b.push(`<div class="blk"><p class="season">${esc(s)}</p></div>`); }
+      const tag = k === cur ? '<span class="tag here">Estás aquí</span>' : k < cur ? '<span class="tag ok">Ya pasó</span>' : (p.due && days(p.due) <= 31 ? `<span class="tag">${dlabel(p.due)}</span>` : '');
+      const line = plain(p.a || p.b).split(/(?<=\.)\s/)[0];
+      b.push(item(`data-step="${k}"`, esc(p.t), esc(line) + (tag ? '<br>' + tag : ''), `<span class="when">${esc(p.d)}</span>`, k === cur ? 'here' : k < cur ? 'past' : ''));
+    });
+    setBlocks('p-cam', b, keep);
+    return;
+  }
+  buildStage();
+  updateStage();
+  const k = st.cam, p = PASOS[k];
+  $('#cam-ttl').textContent = narrow() ? `${k + 1} de ${PASOS.length}` : `Fecha ${k + 1} de ${PASOS.length}`;
+  $('#cprev').disabled = k === 0; $('#cnext').disabled = k === PASOS.length - 1;
+  const b = [];
+  if (st.mot) {
+    const M = st.mot === 'foco' ? FOCO : MOTORES[st.mot];
+    const back = `<button class="chip" data-back="1" style="margin-bottom:8px">← Volver a la fecha</button>`;
+    const head = st.mot === 'foco' ? `<p class="dt">Tu foco</p><h2>${esc(FOCO.t)}</h2>` : `<p class="dt">Forma de ganar</p><h2>${esc(NAMES[st.mot])}</h2><span class="tag">${esc(M.tk)}</span> <span class="tag ok">Primer ingreso: ${esc(M.ini)}</span>`;
+    b.push({ h: `<div class="blk title">${back}${head}</div>`, parts: [`<div class="blk">${back}</div>`, `<div class="blk title">${head}</div>`] });
+    b.push(...M.rows.map(([l, v]) => textBlock('row', rich(v), `<p class="lab">${esc(l)}</p>`)), linksBlock(M.links), planRefs(M.plan));
+  } else {
+    b.push(`<div class="blk title"><p class="dt">${esc(p.d)}</p><h2>${esc(p.t)}</h2>${p.due ? `<span class="tag">${dlabel(p.due)}</span>` : ''}${k === cur ? ' <span class="tag here">Estás aquí</span>' : ''}</div>`);
+    if (p.a) b.push(textBlock('card', `<strong style="color:var(--pri)">Qué hacer:</strong> ${rich(p.a)}`));
+    b.push(textBlock('', rich(p.b)));
+    if (p.check) b.push(...checkBlocks('paso'));
+    b.push(linksBlock(p.links));
+    const fb = m => `<button class="chip" data-mot="${m}">${esc(NAMES[m])} ›</button>`;
+    b.push({ h: `<div class="blk"><p class="lab">Esta fecha te ayuda a ganar en</p><div class="links">${p.feeds.map(fb).join('')}</div></div>`, parts: p.feeds.map((m, i) => `<div class="blk">${i ? '' : '<p class="lab">Esta fecha te ayuda a ganar en</p>'}<div class="links">${fb(m)}</div></div>`) });
+    b.push(planRefs(p.plan));
+  }
+  setBlocks('p-cam', b, keep);
+}
+
+// ---------- GUÍA
+const ILL = `<svg class="gill" viewBox="0 0 360 200" role="img" aria-label="Dibujo del mapa: arriba un camino con fechas, abajo tarjetas de formas de ganar unidas por una línea verde"><rect width="360" height="104" fill="#FBF3E4"/><rect y="104" width="360" height="96" fill="#EEF7F2"/><rect y="104" width="360" height="2" fill="#CDBF9F"/><path d="M20 90 C 100 80 160 70 220 60 S 320 40 344 34" fill="none" stroke="#E3D8C3" stroke-width="4" stroke-linecap="round"/><path d="M20 90 C 60 85 90 80 110 77" fill="none" stroke="#0F6E56" stroke-width="4" stroke-linecap="round"/><g fill="#fff" stroke="#A9B7B0" stroke-width="2"><circle cx="60" cy="85" r="5"/><circle cx="170" cy="68" r="5"/><circle cx="230" cy="58" r="5"/><circle cx="290" cy="46" r="5"/><circle cx="344" cy="34" r="5"/></g><circle cx="110" cy="77" r="9" fill="#BA7517" stroke="#0F6E56" stroke-width="2"/><path d="M110 86 L110 104 C110 120 70 118 70 132" fill="none" stroke="#0F6E56" stroke-width="2.4"/><rect x="24" y="132" width="92" height="40" rx="10" fill="#F2FBF7" stroke="#1D9E75" stroke-width="2"/><rect x="134" y="132" width="92" height="40" rx="10" fill="#fff" stroke="#CFE3D8" stroke-width="1.5"/><rect x="244" y="132" width="92" height="40" rx="10" fill="#fff" stroke="#CFE3D8" stroke-width="1.5"/><text x="70" y="157" font-size="12" font-weight="700" text-anchor="middle" fill="#16261F" font-family="Plus Jakarta Sans,sans-serif">Empresas</text><text x="180" y="157" font-size="12" font-weight="700" text-anchor="middle" fill="#16261F" font-family="Plus Jakarta Sans,sans-serif">Honorarios</text><text x="290" y="157" font-size="12" font-weight="700" text-anchor="middle" fill="#16261F" font-family="Plus Jakarta Sans,sans-serif">Consulta</text><text x="14" y="22" font-size="12" font-weight="700" fill="#0B5A46" font-family="Plus Jakarta Sans,sans-serif">Tus fechas →</text><text x="14" y="124" font-size="12" font-weight="700" fill="#0B5A46" font-family="Plus Jakarta Sans,sans-serif">Tus formas de ganar</text></svg>`;
+const GUIA = [
+  ['Bienvenida, Jenny', [`<p class="para">Esta herramienta es tu plan de trabajo de 2026 a 2029, ordenado para que sepas qué hacer y cuándo. Tiene cuatro partes:</p>`, `<div class="grow"><b>1</b><p class="para"><strong>La asesoría:</strong> de qué se trata todo esto, en simple.</p></div>`, `<div class="grow"><b>2</b><p class="para"><strong>Hoy:</strong> lo urgente y tus tareas de la semana.</p></div>`, `<div class="grow"><b>3</b><p class="para"><strong>Mi camino:</strong> tus fechas, una tras otra, en un mapa.</p></div>`, `<div class="grow"><b>4</b><p class="para"><strong>El plan:</strong> lo esencial, el documento completo y todos los enlaces.</p></div>`]],
+  ['La idea central', [`<p class="q" style="margin:0">No tienes que reinventarte: tienes que cobrar por lo que ya eres.</p>`, `<p class="para"><strong>Tu foco:</strong> trauma, violencia, acoso laboral y peritaje. Tu combinación es escasa, y llevas 15 años en lo que la Ley Karin hoy exige a todas las empresas.</p>`, `<p class="para">Competir como psicóloga general es competir por precio: hay 109.007 psicólogos inscritos en Chile.</p>`]],
+  ['De dónde vendrá tu ingreso', [`<p class="para">Son cuatro formas de ganar. Se refuerzan entre sí: la misma especialidad sirve en todas.</p>`, `<div class="grow"><b>1</b><p class="para"><strong>Empresas (Ley Karin):</strong> investigación de denuncias, talleres y protocolo de crisis.</p></div>`, `<div class="grow"><b>2</b><p class="para"><strong>Honorarios y peritajes:</strong> supervisión clínica, Clinelia online y peritajes para la Defensoría.</p></div>`, `<div class="grow"><b>3</b><p class="para"><strong>Consulta especializada:</strong> programa breve de trauma, acoso laboral y grupos.</p></div>`, `<div class="grow"><b>4</b><p class="para"><strong>Pacientes en el extranjero:</strong> ya existe; hay que ordenarlo (boleta, Wise, país por país).</p></div>`]],
+  ['Cómo leer el mapa', [ILL, `<div class="grow"><b>↑</b><p class="para"><strong>Arriba</strong> están tus fechas, de hoy a 2029. El brote marca dónde estás.</p></div>`, `<div class="grow"><b>↓</b><p class="para"><strong>Abajo</strong> están tus 4 formas de ganar y tu foco.</p></div>`, `<div class="grow"><b>|</b><p class="para">La <strong>línea verde</strong> que baja muestra a qué forma de ganar ayuda cada fecha. Toca una fecha para ver qué hacer.</p></div>`]],
+  ['Por dónde empezar', [`<p class="para">Abre <strong>Hoy</strong>: ahí están tus 8 tareas de esta semana, para marcarlas a medida que avances.</p>`, `<div class="card" style="background:var(--golds);border-color:#EED3A6"><p class="para"><strong>Lo más urgente:</strong> postular a la supervisión clínica (cierra el lunes 21-12) e inscribirte gratis en LasOtras antes del 31-12.</p></div>`, `<p class="para">Si quieres entender de qué se trata todo esto, abre <strong>La asesoría</strong>. Y puedes volver a esta guía cuando quieras con el botón <strong>¿Cómo se usa?</strong></p>`]]
+];
+function renderGuia() {
+  const [t, parts] = GUIA[st.gi];
+  setBlocks('p-guia', [`<div class="blk big2"><p class="dt">Cómo se usa · ${st.gi + 1} de ${GUIA.length}</p><h1>${t}</h1></div>`, ...parts.map(x => `<div class="blk">${x}</div>`)]);
+  $('#gn').textContent = `${st.gi + 1} de ${GUIA.length}`;
+  $('#gprev').disabled = st.gi === 0;
+  $('#gnext').textContent = st.gi === GUIA.length - 1 ? 'Empezar →' : 'Siguiente ›';
+}
+
+// ---------- PRESENTACIÓN
+const fmtN = n => Math.round(n).toLocaleString('es-CL');
+const SPROUT_BIG = `<svg class="sprout-big" viewBox="0 0 200 220" aria-hidden="true">
+  <path class="dr" d="M100 210 V110" stroke="#0F6E56" stroke-width="7" stroke-linecap="round" fill="none" style="--len:110;--d:.2s"/>
+  <path class="leaf l1" d="M100 130 C 100 90 70 62 30 62 C 30 102 60 130 100 130 Z" fill="#1D9E75"/>
+  <path class="leaf l2" d="M100 118 C 100 84 126 58 162 58 C 162 92 136 118 100 118 Z" fill="#1D9E75"/>
+  <circle class="pop" cx="100" cy="92" r="11" fill="#BA7517" style="--d:1.5s"/>
+  <g class="roots" stroke="#7CCBAE" stroke-width="3" fill="none" stroke-linecap="round">
+    <path class="dr" d="M100 210 C 80 215 50 214 20 218" style="--len:90;--d:.6s"/><path class="dr" d="M100 210 C 120 215 150 214 180 218" style="--len:90;--d:.7s"/>
+  </g></svg>`;
+const TREE = `<svg class="tree" viewBox="0 0 800 300" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#1D9E75" stroke-width="5" stroke-linecap="round">
+    <path class="dr" d="M400 280 C 400 200 120 210 110 70" style="--len:460;--d:.3s"/>
+    <path class="dr" d="M400 280 C 400 190 300 170 300 70" style="--len:260;--d:.45s"/>
+    <path class="dr" d="M400 280 C 400 190 500 170 500 70" style="--len:260;--d:.6s"/>
+    <path class="dr" d="M400 280 C 400 200 680 210 690 70" style="--len:460;--d:.75s"/>
+  </g></svg>`;
+const SLIDES = [
+  { k: 'portada', h: () => `<div class="s-center">${SPROUT_BIG}<p class="kick up" style="--d:.3s">Micelio de mi Alma · asesoría profesional</p><h1 class="up mega" style="--d:.5s">Tu plan,<br>Jenny</h1><p class="up lead" style="--d:.8s">2026 → 2029. Qué hacer, cuándo y por qué.</p></div>` },
+  { k: 'que', h: () => `<p class="kick up">¿De qué se trata?</p><h2 class="up big" style="--d:.15s">Tres piezas que se arman en orden</h2>
+     <div class="three">${[['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>', 'Investigación', 'Se revisó tu experiencia, el mercado, la ley y las fechas. Fuentes del 16-12-2026, revisadas dos veces.'], ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>', 'Un plan', '15 secciones con lo que conviene hacer de aquí a 2029.'], ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 13c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 11c0-3 2-5 6-5 0 3-2 5-6 5z"/></svg>', 'Tu herramienta', 'Para usar en el día a día: tareas, fechas y enlaces.']].map(([i, t, d], n) => `<div class="pc up" style="--d:${.35 + n * .25}s"><span class="ico">${i}</span><b>${n + 1}. ${t}</b><span>${d}</span></div>${n < 2 ? `<span class="arrow up" style="--d:${.5 + n * .25}s">→</span>` : ''}`).join('')}</div>` },
+  { k: 'pregunta', h: () => `<div class="s-center"><p class="kick up">La pregunta de fondo</p><h2 class="words big2">${'¿Cómo ganar más y mejor con lo que ya sabes hacer?'.split(' ').map((w, i) => `<span style="--d:${.2 + i * .12}s">${w}</span>`).join(' ')}</h2><p class="up lead" style="--d:1.6s">Sin empezar de cero.</p></div>` },
+  { k: 'mercado', h: () => `<p class="kick up">Cómo está el mercado</p>
+     <div class="stats"><div class="stat up" style="--d:.2s"><span class="count" data-to="109007">0</span><small>psicólogos inscritos en Chile</small></div>
+     <div class="stat up" style="--d:.5s"><span class="count" data-to="28000" data-pre="$">$0</span><small>mediana de lo que se cobra online</small></div></div>
+     <div class="crowd up" style="--d:.8s" aria-hidden="true">${Array.from({ length: 120 }, (_, i) => `<i${i === 57 ? ' class="me"' : ''} style="--d:${(.8 + (i % 20) * .03).toFixed(2)}s"></i>`).join('')}</div>
+     <p class="up lead" style="--d:1.4s">Competir como psicóloga general es <strong>competir por precio</strong>.</p>` },
+  { k: 'tu', h: () => `<p class="kick up">Lo que te hace distinta</p>
+     <div class="stats"><div class="stat up" style="--d:.2s"><span class="count" data-to="17">0</span><small>años de clínica</small></div><div class="stat up" style="--d:.4s"><span class="count" data-to="2011" data-plain="1">0</span><small>pionera en acoso laboral y sexual en salud pública</small></div></div>
+     <div class="seed">${['Trauma', 'Violencia', 'Acoso laboral', 'Peritaje'].map((t, i) => `<span class="pill2 pop" style="--d:${.8 + i * .18}s">${t}</span>`).join('<b class="plus pop" style="--d:' + 0 + 's">+</b>')}</div>
+     <p class="up lead" style="--d:1.7s">Esa combinación es <strong>escasa</strong>.</p>` },
+  { k: 'karin', h: () => `<p class="kick up">La oportunidad</p><h2 class="up big" style="--d:.15s">La Ley Karin</h2>
+     <p class="up lead" style="--d:.35s">Obliga a <strong>todas las empresas</strong> a prevenir e investigar el acoso en el trabajo.</p>
+     <div class="stats"><div class="stat up" style="--d:.6s"><span class="count" data-to="44212">0</span><small>denuncias en el primer año <span class="ev ev-i">inferido</span></small></div>
+     <div class="stat up" style="--d:.85s"><span class="count" data-to="15">0</span><small>años que llevas en exactamente eso</small></div></div>` },
+  { k: 'respuesta', h: () => `<div class="s-center quote-slide"><p class="kick up">La respuesta del plan</p><h2 class="up big2" style="--d:.2s">No tienes que reinventarte.</h2><h2 class="up big2 gold" style="--d:.9s">Tienes que cobrar por lo que ya eres.</h2></div>` },
+  { k: 'ganar', h: () => `<p class="kick up">De dónde vendrá tu ingreso</p><h2 class="up big" style="--d:.1s">Cuatro formas de ganar, una sola raíz</h2>
+     <div class="treewrap">${TREE}<div class="branches">${[['Empresas (Ley Karin)', '14-18 UF por investigación'], ['Honorarios y peritajes', '12 UF por informe'], ['Consulta especializada', '$45.000-$60.000 por sesión'], ['Pacientes en el extranjero', 'USD 50-60']].map(([t, v], i) => `<div class="br pop" style="--d:${1 + i * .2}s"><b>${t}</b><span>${v}</span></div>`).join('')}</div><div class="root pop" style="--d:.2s">Tu foco</div></div>
+     <p class="up lead small" style="--d:1.9s">Se refuerzan entre sí: la misma especialidad vende en las cuatro.</p>` },
+  { k: 'estudiar', h: () => `<p class="kick up">Qué estudiar</p><h2 class="up big" style="--d:.1s">Primero, lo gratis</h2>
+     <div class="stats three-s"><div class="stat up" style="--d:.3s"><span class="count" data-to="8">0</span><small>certificados</small></div><div class="stat up" style="--d:.5s"><span class="count" data-to="61" data-pre="~">0</span><small>horas</small></div><div class="stat up" style="--d:.7s"><span class="count" data-to="0" data-pre="$">$0</span><small>de costo</small></div></div>
+     <div class="bar up" style="--d:.9s"><i style="--d:1.1s"></i><span>de enero a marzo de 2027, a ~5 horas por semana</span></div>
+     <p class="up lead small" style="--d:1.5s">Formación pagada, solo cuando un cliente o una oferta la pida <strong>por escrito</strong>.</p>` },
+  { k: 'camino', h: () => `<p class="kick up">El camino</p><h2 class="up big" style="--d:.1s">De hoy a 2029, paso a paso</h2>
+     <div class="tl">${[['Hoy', '8 tareas'], ['21-12', 'Supervisión'], ['31-12', 'LasOtras gratis'], ['Ene-mar', 'Cursos gratis'], ['10-03', 'Decidir forense'], ['31-05', 'Decidir trauma'], ['Dic-27', 'Meta 12 meses'], ['Dic-29', 'Meta 3 años']].map(([d, t], i) => `<div class="tp pop" style="--d:${.4 + i * .2}s"><i></i><b>${d}</b><span>${t}</span></div>`).join('')}<div class="tline" style="--d:.3s"></div></div>` },
+  { k: 'decision', h: () => `<p class="kick up">La decisión de 2027 (la eliges tú)</p><h2 class="up big" style="--d:.1s">¿Trauma o forense?</h2>
+     <div class="vs"><div class="opt rec up" style="--d:.3s"><span class="badge">Recomendada</span><b>Trauma</b><span>Profundizar en lo que ya haces en consulta</span><div class="money"><i style="--w:54%;--d:.8s"></i></div><strong>$1.800.000</strong><small>pagando antes del 31-05-2027 · 200 h</small></div>
+     <div class="opt up" style="--d:.5s"><b>Forense</b><span>Otro oficio: informes que se defienden ante un tribunal</span><div class="money"><i style="--w:80%;--d:1s"></i></div><strong>$2.680.000</strong><small>pagando antes del 10-03-2027 · 372 h</small></div></div>
+     <p class="up lead small" style="--d:1.4s">«¿Te ves más acompañando procesos de reparación, o evaluando y escribiendo informes para tribunales?»</p>` },
+  { k: 'ley', h: () => `<p class="kick up">Lo que la ley permite</p><h2 class="up big" style="--d:.1s">Para trabajar tranquila</h2>
+     <div class="yn"><div class="col"><p class="yes up" style="--d:.3s">✓ Sí</p>${['Psicoterapia y psicodiagnóstico', 'Teleatención con ficha', 'Investigar denuncias Ley Karin, sin vínculo con las partes'].map((t, i) => `<p class="it up" style="--d:${.45 + i * .15}s">${t}</p>`).join('')}</div>
+     <div class="col"><p class="no up" style="--d:.5s">✕ No</p>${['Recetar o ajustar fármacos', 'Ser perita y terapeuta de la misma persona', 'Decir «especialista» sin especialidad acreditada'].map((t, i) => `<p class="it up" style="--d:${.65 + i * .15}s">${t}</p>`).join('')}</div></div>` },
+  { k: 'ahora', h: () => `<p class="kick up">Lo urgente</p><h2 class="up big" style="--d:.1s">Esta semana</h2>
+     <div class="urg">${[['2026-12-21', 'Lun 21-12', 'Cierra el aviso de supervisión clínica'], ['2026-12-31', 'Jue 31-12', 'Último día gratis en LasOtras']].map(([iso, d, t], i) => { const n = days(iso); return `<div class="u pop" style="--d:${.3 + i * .25}s"><span class="ud">${d}</span><span class="un">${n > 0 ? `<span class="count" data-to="${n}">0</span>` : (n === 0 ? 'hoy' : '✓')}</span><span class="ul">${n > 1 ? 'días' : n === 1 ? 'día' : ''}</span><span class="ut">${t}</span></div>`; }).join('')}</div>
+     <p class="up lead small" style="--d:1s">Y 8 tareas cortas, que marcas en tu herramienta.</p>` },
+  { k: 'herramienta', h: () => `<p class="kick up">Tu herramienta</p><h2 class="up big" style="--d:.1s">Tres pestañas, nada más</h2>
+     <div class="mocks">${[['Hoy', 'Tus tareas y las fechas que vienen', '<span class="mk-row"></span><span class="mk-row ok"></span><span class="mk-row"></span>'], ['Mi camino', 'Tus fechas en un mapa', '<svg viewBox="0 0 120 50"><path d="M5 40 C 40 35 70 25 115 10" stroke="#0F6E56" stroke-width="3" fill="none"/><circle cx="40" cy="34" r="5" fill="#BA7517"/></svg>'], ['El plan', 'Lo esencial y el documento completo', '<span class="mk-row"></span><span class="mk-row"></span><span class="mk-row short"></span>']].map(([t, d, m], i) => `<div class="mock pop" style="--d:${.3 + i * .2}s"><div class="mk">${m}</div><b>${t}</b><span>${d}</span></div>`).join('')}</div>` },
+  { k: 'fin', h: () => `<div class="s-center">${SPROUT_BIG}<h2 class="up big2" style="--d:.4s">Vamos paso a paso.</h2><p class="up lead" style="--d:.7s">Lo legal y tributario se confirma con un abogado o contador antes de actuar.</p><button class="btn up gobtn" style="--d:1s" data-go="hoy">Abrir mi herramienta →</button></div>` }
+];
+function renderPres() {
+  const deck = $('#deck'), i = st.pi;
+  deck.innerHTML = `<section class="sl on" aria-roledescription="diapositiva" aria-label="${i + 1} de ${SLIDES.length}">${SLIDES[i].h()}</section>`;
+  $('#pn').textContent = `${i + 1} / ${SLIDES.length}`;
+  $('#pprev').disabled = i === 0; $('#pnext').disabled = i === SLIDES.length - 1;
+  $('#pdots').innerHTML = SLIDES.map((s, k) => `<button class="pd${k === i ? ' on' : ''}" data-pi="${k}" aria-label="Diapositiva ${k + 1}"></button>`).join('');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  deck.querySelectorAll('.count').forEach(el => {
+    const to = +el.dataset.to, pre = el.dataset.pre || '', f = el.dataset.plain ? (n => String(Math.round(n))) : fmtN;
+    const delay = parseFloat(getComputedStyle(el.closest('[style*="--d"]') || el).getPropertyValue('--d')) * 1000 || 0;
+    if (reduce || to === 0) { el.textContent = pre + f(to); return; }
+    const t0 = performance.now() + delay, dur = 1300;
+    const step = now => { const p = Math.min(1, Math.max(0, (now - t0) / dur)); el.textContent = pre + f(to * (1 - Math.pow(1 - p, 3))); if (p < 1 && el.isConnected) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+function goPres(k) { st.pi = Math.max(0, Math.min(SLIDES.length - 1, k)); renderPres(); snap(); }
+
+// ---------- EL PLAN
+const PLAN_BACK = { glos: 'menu', foco: 'menu', ganar: 'menu', dec: 'menu', nc: 'menu', idx: 'menu', dir: 'menu', m1: 'ganar', m2: 'ganar', m3: 'ganar', m4: 'ganar', sec: 'idx' };
+function blockHTML(b) {
+  if (b.t === 'h3') return `<div class="blk"><h3 id="h-${b.id}">${b.h}</h3></div>`;
+  if (b.t === 'p') { const ch = splitHTML(b.h), h = `<div class="blk"><p>${b.h}</p></div>`; return ch.length > 1 ? { h, parts: ch.map(c => `<div class="blk"><p>${c}</p></div>`) } : h; }
+  if (b.t === 'li') { const ch = splitHTML(b.h), w = (c, i) => `<div class="blk"><div class="li"><span class="ln">${i ? '' : (b.n ? b.n + '.' : '•')}</span><div>${c}</div></div></div>`; return ch.length > 1 ? { h: w(b.h, 0), parts: ch.map(w) } : w(b.h, 0); }
+  if (b.t === 'quote') { const ch = splitHTML(b.h), h = `<div class="blk"><blockquote>${b.h}</blockquote></div>`; return ch.length > 1 ? { h, parts: ch.map(c => `<div class="blk"><blockquote>${c}</blockquote></div>`) } : h; }
+  return '';
+}
+function tableBlocks(b) {
+  if (!narrow()) return [`<div class="blk"><div class="scroll"><table><thead><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`];
+  return b.rows.map(r => {
+    const title = r[0], fields = r.slice(1).map((c, i) => [b.head[i + 1], c]), pl = title.replace(/<[^>]+>/g, '');
+    const full = `<div class="blk"><div class="rc">${b.head[0] ? `<dl><dt>${b.head[0]}</dt></dl>` : ''}<p class="rt">${title}</p><dl>${fields.map(([h, c]) => `<dt>${h}</dt><dd>${c}</dd>`).join('')}</dl></div></div>`;
+    const parts = [`<div class="blk"><div class="rc"><p class="rt">${title}</p></div></div>`];
+    fields.forEach(([h, c]) => splitHTML(c).forEach((x, j) => parts.push(`<div class="blk"><div class="rc"><p class="lab">${esc(pl.slice(0, 60))} (sigue)</p><dl>${j ? '' : `<dt>${h}</dt>`}<dd>${x}</dd></dl></div></div>`)));
+    return { h: full, parts };
+  });
+}
+function rowsBlocks(M) { return M.rows.map(([l, v]) => textBlock('row', rich(v), `<p class="lab">${esc(l)}</p>`)); }
+function estado(e) { return e.includes('ev-c') ? 'c' : e.includes('ev-i') ? 'i' : e.includes('class="ev') ? 'v' : 'o'; }
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+function renderPlan(keep, at) {
+  const v = st.plan, sub = $('#sub-plan');
+  sub.classList.toggle('on', v !== 'menu'); $('#ctrls').classList.toggle('on', v === 'dir');
+  $('#sprev').hidden = $('#snext').hidden = v !== 'sec';
+  const b = [];
+  if (v === 'menu') {
+    b.push(`<div class="blk big"><h1>El plan</h1><p class="muted">Primero lo esencial. Al final, el documento completo y todos los enlaces.</p></div>`);
+    b.push(item('data-plan="foco"', 'Tu foco', 'En qué te conviene concentrarte, y por qué'));
+    b.push(item('data-plan="ganar"', 'Tus 4 formas de ganar', 'Empresas, honorarios, consulta y pacientes en el extranjero'));
+    b.push(item('data-plan="dec"', 'Las decisiones que te tocan', 'Cuánto invertir en estudiar, y trauma o forense'));
+    b.push(item('data-plan="nc"', 'Lo que no conviene', 'Seis cosas que mejor evitar'));
+    b.push(item('data-plan="idx"', 'El plan completo', `Las ${DATA.sections.length} secciones del documento, íntegras`));
+    b.push(item('data-plan="dir"', 'Buscar un enlace', `Los ${DATA.dir.length} enlaces del directorio`));
+    b.push(item('data-plan="glos"', 'Palabras clave', 'Qué significa Ley Karin, RNPI, peritaje, UF y otras'));
+    b.push(`<div class="blk">${LEG}</div>`);
+    $('#plan-ttl').textContent = '';
+  } else if (v === 'foco') {
+    $('#plan-ttl').textContent = 'Tu foco';
+    b.push(`<div class="blk title"><h2>${esc(FOCO.t)}</h2></div>`, ...rowsBlocks(FOCO), linksBlock(FOCO.links), planRefs(FOCO.plan));
+  } else if (v === 'ganar') {
+    $('#plan-ttl').textContent = 'Tus 4 formas de ganar';
+    b.push(`<div class="blk title"><h2>Tus 4 formas de ganar</h2><p class="muted">Se refuerzan entre sí: la misma especialidad sirve en las cuatro.</p></div>`);
+    ['m1', 'm2', 'm3', 'm4'].forEach(m => b.push(item(`data-plan="${m}"`, esc(NAMES[m]), `${esc(MOTORES[m].tk)} · primer ingreso: ${esc(MOTORES[m].ini)}`)));
+  } else if (MOTORES[v]) {
+    const M = MOTORES[v]; $('#plan-ttl').textContent = 'Formas de ganar';
+    b.push(`<div class="blk title"><h2>${esc(NAMES[v])}</h2><span class="tag">${esc(M.tk)}</span> <span class="tag ok">Primer ingreso: ${esc(M.ini)}</span></div>`, ...rowsBlocks(M), linksBlock(M.links), planRefs(M.plan));
+  } else if (v === 'dec') {
+    $('#plan-ttl').textContent = 'Decisiones';
+    b.push(`<div class="blk title"><h2>Las decisiones que te tocan</h2></div>`);
+    DECISIONES.forEach(d => {
+      const head = `<p class="dt">Fecha: ${esc(d.f)}</p><h3 style="font-size:20px;margin:2px 0 6px">${esc(d.t)}</h3>`;
+      const ps = [`<p class="para"><strong>Opciones:</strong> ${rich(d.o)}</p>`, `<p class="para"><strong>Recomendación:</strong> ${rich(d.r)}</p>`, d.q ? `<p class="q">«${esc(d.q)}»</p>` : ''].filter(Boolean);
+      const btn = `<p style="margin:8px 0 0"><button class="chip" data-sec="${d.plan[0]}" data-at="${esc(d.plan[1])}">Leer: ${esc(d.plan[1])} ›</button></p>`;
+      b.push({ h: `<div class="blk"><div class="card">${head}${ps.join('')}${btn}</div></div>`, parts: [`<div class="blk"><div class="card">${head}${ps[0]}</div></div>`, ...ps.slice(1).map(x => `<div class="blk"><div class="card">${x}</div></div>`), `<div class="blk">${btn}</div>`] });
+    });
+    b.push(`<div class="blk"><div class="card" style="background:var(--golds);border-color:#EED3A6"><p class="para">${esc(SOLO_TU)}</p></div></div>`);
+  } else if (v === 'glos') {
+    $('#plan-ttl').textContent = 'Palabras clave';
+    b.push(`<div class="blk title"><h2>Palabras clave</h2><p class="muted">Lo que significan, en simple.</p></div>`);
+    ASESORIA[8].c.forEach(x => { const m = x.slice(2).match(/^\*\*(.+?):\*\*\s*(.*)$/); if (m) b.push(textBlock('row', rich(m[2]), `<p class="lab">${esc(m[1])}</p>`)); });
+  } else if (v === 'nc') {
+    $('#plan-ttl').textContent = 'Lo que no conviene';
+    b.push(`<div class="blk title"><h2>Lo que no conviene</h2></div>`, ...NO_CONVIENE.map(t => `<div class="blk"><div class="nc">${esc(t)}</div></div>`), `<div class="blk"><button class="chip" data-sec="s5" data-at="Lo que no estudiar ahora">Lo que no estudiar ahora, y por qué ›</button></div>`);
+  } else if (v === 'idx') {
+    $('#plan-ttl').textContent = 'El plan completo';
+    b.push(`<div class="blk title"><h2>El plan completo</h2><p class="muted">Versión 2 · 16-12-2026. El documento íntegro, sección por sección.</p></div>`);
+    DATA.sections.forEach(s => { const m = s.title.match(/^(\d+)\. (.*)/); b.push(item(`data-sec="${s.id}"`, esc(m ? m[2] : s.title), m ? `Sección ${m[1]}` : '')); });
+  } else if (v === 'sec') {
+    const s = DATA.sections.find(x => x.id === st.sec) || DATA.sections[1], i = DATA.sections.indexOf(s);
+    $('#plan-ttl').textContent = s.title; $('#sprev').disabled = i === 0; $('#snext').disabled = i === DATA.sections.length - 1;
+    b.push(`<div class="blk"><h2 class="st">${esc(s.title)}</h2></div>`);
+    if (s.dir) { s.blocks.forEach(x => b.push(blockHTML(x))); b.push(`<div class="blk"><button class="btn" data-plan="dir">Abrir el buscador de enlaces (${DATA.dir.length})</button></div>`); }
+    else s.blocks.forEach(x => { if (x.t === 'table') b.push(...tableBlocks(x)); else b.push(blockHTML(x)); });
+    setBlocks('p-plan', b, keep);
+    const p = $('#p-plan');
+    if (at) { const key = at.split(':')[0].trim().toLowerCase(), h = s.blocks.find(x => x.t === 'h3' && x.h.replace(/<[^>]+>/g, '').toLowerCase().startsWith(key)); if (h) { p._anchor = 'h-' + h.id; layout(p); return; } }
+    if (!narrow()) window.scrollTo(0, 0);
+    return;
+  } else if (v === 'dir') {
+    $('#plan-ttl').textContent = 'Buscar un enlace';
+    const q = norm(st.q.trim()), res = DATA.dir.filter(d => (!st.g || d.g === st.g) && (!st.e || estado(d.e) === st.e) && (!q || norm((d.q + ' ' + d.p + ' ' + d.g + ' ' + d.l).replace(/<[^>]+>/g, ' ')).includes(q)));
+    const s15 = DATA.sections.find(x => x.id === 's15');
+    if (narrow() && !q && !st.g && !st.e) {
+      b.push(`<div class="blk note">Busca arriba, o elige un tema. ${s15.blocks[0].h}</div>`);
+      DATA.groups.forEach(g => b.push(item(`data-grp="${esc(g)}"`, g, `${DATA.dir.filter(d => d.g === g).length} enlaces`)));
+    } else {
+      b.push(`<div class="blk note">${res.length} de ${DATA.dir.length} enlaces.</div>`);
+      if (narrow() && st.g) b.push(`<div class="blk"><button class="chip" data-grp="*">← Todos los temas</button></div>`);
+      res.forEach(d => b.push({ h: `<div class="blk"><article class="lnk"><span class="lg">${d.g}</span><h3>${d.q}</h3><p>${d.p}</p><div class="ll">${d.l}</div><div>${d.e}</div></article></div>`, parts: [`<div class="blk"><article class="lnk"><span class="lg">${d.g}</span><h3>${d.q}</h3></article></div>`, `<div class="blk"><article class="lnk"><p>${d.p}</p><div class="ll">${d.l}</div><div>${d.e}</div></article></div>`] }));
+      if (!res.length) b.push('<div class="blk"><p>No hay enlaces con esa búsqueda.</p></div>');
+    }
+    b.push(`<div class="blk">${LEG}</div>`, ...splitHTML(s15.blocks[1].h + ' ' + s15.blocks[2].h).map(c => `<div class="blk note">${c}</div>`));
+  }
+  setBlocks('p-plan', b, keep);
+  if (!keep && !narrow()) window.scrollTo(0, 0);
+}
+
+// ---------- navegación
+function go(v, replace = true) {
+  if (v === 'mapa') v = 'camino'; if (v === 'enlaces') { v = 'plan'; st.plan = 'dir'; }
+  if (v === 'guia') { v = 'pres'; st.pi = SLIDES.findIndex(x => x.k === 'herramienta'); }
+  if (v === 'ases') v = 'pres';
+  if (!['hoy', 'camino', 'plan', 'pres'].includes(v)) v = 'hoy';
+  st.view = v; document.body.classList.toggle('wide', (v === 'camino' && st.camMode === 'mapa') || v === 'pres');
+  $$('.view').forEach(x => x.classList.toggle('on', x.id === 'v-' + v));
+  $$('.nav [data-go],.tabs [data-go]').forEach(b => b.setAttribute('aria-current', b.dataset.go === v ? 'page' : 'false'));
+  if (replace && location.hash !== '#' + v) history.replaceState(null, '', '#' + v);
+  if (v === 'plan') renderPlan(true); else if (v === 'camino') renderCamino(true); else if (v === 'pres') renderPres(); else renderHoy(true);
+  if (!narrow()) window.scrollTo(0, 0);
+  snap();
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('.pg-prev,.pg-next,[data-pi],#pprev,#pnext,[data-go],[data-cammode],[data-step],[data-mot],[data-back],[data-plan],[data-sec],[data-grp],#cprev,#cnext,#pback,#sprev,#snext,#gprev,#gnext');
+  if (!t) return;
+  if (t.classList.contains('pg-prev') || t.classList.contains('pg-next')) { turn(t.closest('.pane'), t.classList.contains('pg-next') ? 1 : -1); return; }
+  if (t.dataset.pi) goPres(+t.dataset.pi);
+  else if (t.id === 'pprev' || t.id === 'pnext') goPres(st.pi + (t.id === 'pnext' ? 1 : -1));
+  else if (t.dataset.go) { if (st.view === 'pres' && t.dataset.go === 'hoy') setSeen(); if (t.dataset.go === 'pres') st.pi = 0; go(t.dataset.go); }
+  else if (t.dataset.cammode) { st.camMode = t.dataset.cammode; document.body.classList.toggle('wide', st.camMode === 'mapa'); renderCamino(); if (st.camMode === 'mapa') buildStage(true); }
+  else if (t.dataset.step) { st.cam = +t.dataset.step; st.mot = ''; const was = st.camMode; st.camMode = 'mapa'; if (st.view !== 'camino') go('camino'); else { document.body.classList.add('wide'); renderCamino(); if (was !== 'mapa') buildStage(true); } }
+  else if (t.dataset.mot) { st.mot = t.dataset.mot; st.camMode = 'mapa'; if (st.view !== 'camino') go('camino'); else { renderCamino(); updateStage(); } }
+  else if (t.dataset.back) { st.mot = ''; renderCamino(); updateStage(); }
+  else if (t.dataset.plan) { st.plan = t.dataset.plan; if (st.view !== 'plan') go('plan'); else renderPlan(); }
+  else if (t.dataset.sec) { st.sec = t.dataset.sec; st.plan = 'sec'; if (st.view !== 'plan') { st.view = 'plan'; $$('.view').forEach(x => x.classList.toggle('on', x.id === 'v-plan')); $$('.nav [data-go],.tabs [data-go]').forEach(b => b.setAttribute('aria-current', b.dataset.go === 'plan' ? 'page' : 'false')); history.replaceState(null, '', '#plan'); } renderPlan(false, t.dataset.at); }
+  else if (t.dataset.grp) { st.g = t.dataset.grp === '*' ? '' : t.dataset.grp; $('#g').value = st.g; renderPlan(); }
+  else if (t.id === 'cprev') { st.cam--; st.mot = ''; renderCamino(); }
+  else if (t.id === 'cnext') { st.cam++; st.mot = ''; renderCamino(); }
+  else if (t.id === 'gprev') { st.gi = Math.max(0, st.gi - 1); renderGuia(); }
+  else if (t.id === 'gnext') { if (st.gi < GUIA.length - 1) { st.gi++; renderGuia(); } else { setSeen(); st.gi = 0; go('hoy'); } }
+  else if (t.id === 'pback') { st.plan = PLAN_BACK[st.plan] || 'menu'; renderPlan(); }
+  else if (t.id === 'sprev' || t.id === 'snext') { const i = DATA.sections.findIndex(x => x.id === st.sec) + (t.id === 'snext' ? 1 : -1); if (DATA.sections[i]) { st.sec = DATA.sections[i].id; renderPlan(); } }
+  snap();
+});
+addEventListener('keydown', e => { if (st.view !== 'pres' || e.target.closest('input,select,textarea')) return; if (e.key === 'ArrowRight' || e.key === 'PageDown') goPres(st.pi + 1); if (e.key === 'ArrowLeft' || e.key === 'PageUp') goPres(st.pi - 1); });
+let psx = null; document.addEventListener('touchstart', e => { psx = e.target.closest('#deck') ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+document.addEventListener('touchend', e => { if (!psx) return; const dx = e.changedTouches[0].clientX - psx[0], dy = e.changedTouches[0].clientY - psx[1]; if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) goPres(st.pi + (dx < 0 ? 1 : -1)); psx = null; }, { passive: true });
+addEventListener('hashchange', () => go(location.hash.slice(1), false));
+$('#q').addEventListener('input', e => { st.q = e.target.value; renderPlan(); snap(); });
+$('#g').addEventListener('change', e => { st.g = e.target.value; renderPlan(); snap(); });
+$('#e').addEventListener('change', e => { st.e = e.target.value; renderPlan(); snap(); });
+function snap() { try { window.claude?.hot?.snapshot(() => ({ pi: st.pi, view: st.view, cam: st.cam, camMode: st.camMode, mot: st.mot, gi: st.gi, plan: st.plan, sec: st.sec, q: st.q, g: st.g, e: st.e })); } catch (e) {} }
+function start(saved) {
+  Object.assign(st, saved || {});
+  $('#today').textContent = new Date().toLocaleDateString('es-CL', { weekday: 'short', day: 'numeric', month: 'short' });
+  $('#g').innerHTML = '<option value="">Todos los temas</option>' + DATA.groups.map(g => `<option value="${esc(g)}">${esc(g.replace(/ \(.*\)$/, ''))}</option>`).join('');
+  $('#q').value = st.q; $('#g').value = st.g; $('#e').value = st.e;
+  go(seen() ? (location.hash.slice(1) || st.view || 'hoy') : 'pres', false);
+  document.fonts && document.fonts.ready.then(() => { if (st.view === 'camino') buildStage(true); $$('.view.on .pane').forEach(layout); });
+}
+fetch('data.json').then(r => r.json()).then(d => { DATA = d; const hot = window.claude?.hot; hot && hot.ready ? hot.ready(start) : start(hot?.data ?? {}); })
+  .catch(() => { document.querySelector('main').innerHTML = '<p style="padding:24px">No se pudo cargar el plan. Recarga la página.</p>'; });
+}
+</script>
+</body>
+</html>
